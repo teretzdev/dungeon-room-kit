@@ -1,0 +1,271 @@
+{
+  "schema": "dungeon-archive.room/1",
+  "slug": "store-room",
+  "name": "Supply Store",
+  "category": "Utility",
+  "description": "A plank-floored store room: a long trestle table, stacked crates, barrels and sacks of grain lit by a hanging lantern.",
+  "units": {
+    "grid": 1.5,
+    "wallHeight": 3,
+    "floorThickness": 0.3,
+    "wallThickness": 0.32
+  },
+  "grid": {
+    "w": 8,
+    "h": 7,
+    "cell": 1.5
+  },
+  "footprint": {
+    "width": 12,
+    "depth": 10.5,
+    "height": 3,
+    "squares": 56,
+    "squareMetres": 126
+  },
+  "shape": "rectilinear",
+  "spawn": {
+    "x": 0,
+    "y": 0,
+    "z": 3.45,
+    "facing": 0
+  },
+  "doors": [
+    {
+      "id": "N1",
+      "side": "N",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        -0.75,
+        0,
+        -5.25
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "E2",
+      "side": "E",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        6,
+        0,
+        0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "id": "L1",
+      "color": "#ffc27a",
+      "intensity": 14,
+      "distance": 10,
+      "position": [
+        0,
+        2.5,
+        -0.45
+      ]
+    },
+    {
+      "id": "L2",
+      "color": "#ffa257",
+      "intensity": 9,
+      "distance": 6,
+      "position": [
+        -4.5,
+        1.8,
+        3.15
+      ]
+    }
+  ],
+  "props": [
+    {
+      "type": "table",
+      "grid": {
+        "x": 4,
+        "z": 3.2
+      },
+      "position": [
+        0,
+        0,
+        -0.45
+      ],
+      "options": {
+        "w": 2.8,
+        "d": 1.2,
+        "candle": true
+      }
+    },
+    {
+      "type": "bench",
+      "grid": {
+        "x": 4,
+        "z": 2.15
+      },
+      "position": [
+        0,
+        0,
+        -2.03
+      ],
+      "options": {}
+    },
+    {
+      "type": "bench",
+      "grid": {
+        "x": 4,
+        "z": 4.25
+      },
+      "position": [
+        0,
+        0,
+        1.13
+      ],
+      "options": {}
+    },
+    {
+      "type": "barrel",
+      "grid": {
+        "x": 0.9,
+        "z": 0.9
+      },
+      "position": [
+        -4.65,
+        0,
+        -3.9
+      ],
+      "options": {}
+    },
+    {
+      "type": "barrel",
+      "grid": {
+        "x": 1.8,
+        "z": 0.8
+      },
+      "position": [
+        -3.3,
+        0,
+        -4.05
+      ],
+      "options": {}
+    },
+    {
+      "type": "barrel",
+      "grid": {
+        "x": 6.9,
+        "z": 5.9
+      },
+      "position": [
+        4.35,
+        0,
+        3.6
+      ],
+      "options": {}
+    },
+    {
+      "type": "barrel",
+      "grid": {
+        "x": 0.8,
+        "z": 5.9
+      },
+      "position": [
+        -4.8,
+        0,
+        3.6
+      ],
+      "options": {}
+    },
+    {
+      "type": "crateStack",
+      "grid": {
+        "x": 6.6,
+        "z": 1.4
+      },
+      "position": [
+        3.9,
+        0,
+        -3.15
+      ],
+      "options": {
+        "n": 3,
+        "seed": 3
+      }
+    },
+    {
+      "type": "crateStack",
+      "grid": {
+        "x": 1.6,
+        "z": 4.7
+      },
+      "position": [
+        -3.6,
+        0,
+        1.8
+      ],
+      "options": {
+        "n": 2,
+        "seed": 6
+      }
+    },
+    {
+      "type": "sacks",
+      "grid": {
+        "x": 6.5,
+        "z": 4.8
+      },
+      "position": [
+        3.75,
+        0,
+        1.95
+      ],
+      "options": {
+        "n": 4,
+        "seed": 3
+      }
+    },
+    {
+      "type": "lantern",
+      "grid": {
+        "x": 4,
+        "z": 3.2
+      },
+      "position": [
+        0,
+        0,
+        -0.45
+      ],
+      "options": {
+        "y": 2.55
+      }
+    }
+  ],
+  "files": {
+    "glb": "store-room.glb",
+    "obj": "store-room.obj",
+    "mtl": "store-room.mtl",
+    "json": "store-room.json",
+    "plan": "store-room-plan.svg"
+  },
+  "unity": {
+    "importFormat": "glTF 2.0 binary (.glb) or Wavefront (.obj)",
+    "recommendedScale": 1,
+    "notes": [
+      "1 Unity unit = 1 metre; one grid square = 1.5 m; floor surface sits at y = 0.",
+      "For GLB use glTFast (com.unity.cloud.gltfast) or UnityGLTF; OBJ+MTL imports natively.",
+      "Lights are listed in this manifest rather than baked into the mesh — place Point lights at the given positions.",
+      "Door entries give the opening centre, clear width and the direction it faces."
+    ]
+  },
+  "mesh": {
+    "triangles": 3220,
+    "glbBytes": 265804
+  }
+}

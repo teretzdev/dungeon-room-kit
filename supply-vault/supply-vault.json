@@ -1,0 +1,273 @@
+{
+  "schema": "dungeon-archive.room/1",
+  "slug": "supply-vault",
+  "name": "Supply Vault",
+  "category": "Utility",
+  "description": "An L-shaped store off the north-east corridor: a long table under a lantern, barrels along the wall and crates stacked in the lower arm.",
+  "units": {
+    "grid": 1.5,
+    "wallHeight": 3,
+    "floorThickness": 0.3,
+    "wallThickness": 0.32
+  },
+  "grid": {
+    "w": 9,
+    "h": 7,
+    "cell": 1.5
+  },
+  "footprint": {
+    "width": 13.5,
+    "depth": 10.5,
+    "height": 3,
+    "squares": 47,
+    "squareMetres": 105.8
+  },
+  "shape": "rectilinear",
+  "spawn": {
+    "x": -4.5,
+    "y": 0,
+    "z": 3.15,
+    "facing": 0
+  },
+  "doors": [
+    {
+      "id": "E1",
+      "side": "E",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        6.75,
+        0,
+        -3
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "S2",
+      "side": "S",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        -4.5,
+        0,
+        5.25
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "id": "L1",
+      "color": "#ffc27a",
+      "intensity": 12,
+      "distance": 10,
+      "position": [
+        0,
+        2.4,
+        -3
+      ]
+    },
+    {
+      "id": "L2",
+      "color": "#ffa257",
+      "intensity": 10,
+      "distance": 7,
+      "position": [
+        -4.35,
+        1.8,
+        2.85
+      ]
+    }
+  ],
+  "props": [
+    {
+      "type": "table",
+      "grid": {
+        "x": 4.5,
+        "z": 1.5
+      },
+      "position": [
+        0,
+        0,
+        -3
+      ],
+      "options": {
+        "w": 3,
+        "d": 1.2,
+        "candle": true
+      }
+    },
+    {
+      "type": "bench",
+      "grid": {
+        "x": 4.5,
+        "z": 0.6
+      },
+      "position": [
+        0,
+        0,
+        -4.35
+      ],
+      "options": {}
+    },
+    {
+      "type": "lantern",
+      "grid": {
+        "x": 4.5,
+        "z": 1.5
+      },
+      "position": [
+        0,
+        0,
+        -3
+      ],
+      "options": {
+        "y": 2.5
+      }
+    },
+    {
+      "type": "barrel",
+      "grid": {
+        "x": 0.7,
+        "z": 0.8
+      },
+      "position": [
+        -5.7,
+        0,
+        -4.05
+      ],
+      "options": {}
+    },
+    {
+      "type": "barrel",
+      "grid": {
+        "x": 0.7,
+        "z": 2.1
+      },
+      "position": [
+        -5.7,
+        0,
+        -2.1
+      ],
+      "options": {}
+    },
+    {
+      "type": "barrel",
+      "grid": {
+        "x": 4.2,
+        "z": 5.7
+      },
+      "position": [
+        -0.45,
+        0,
+        3.3
+      ],
+      "options": {}
+    },
+    {
+      "type": "barrel",
+      "grid": {
+        "x": 2.3,
+        "z": 5.9
+      },
+      "position": [
+        -3.3,
+        0,
+        3.6
+      ],
+      "options": {}
+    },
+    {
+      "type": "crate",
+      "grid": {
+        "x": 7.9,
+        "z": 0.8
+      },
+      "position": [
+        5.1,
+        0,
+        -4.05
+      ],
+      "options": {
+        "s": 0.85
+      }
+    },
+    {
+      "type": "crate",
+      "grid": {
+        "x": 7.9,
+        "z": 2.2
+      },
+      "position": [
+        5.1,
+        0,
+        -1.95
+      ],
+      "options": {
+        "s": 0.8,
+        "rot": 0.4
+      }
+    },
+    {
+      "type": "crateStack",
+      "grid": {
+        "x": 3.4,
+        "z": 5.3
+      },
+      "position": [
+        -1.65,
+        0,
+        2.7
+      ],
+      "options": {
+        "n": 2,
+        "seed": 41
+      }
+    },
+    {
+      "type": "sacks",
+      "grid": {
+        "x": 0.9,
+        "z": 5.2
+      },
+      "position": [
+        -5.4,
+        0,
+        2.55
+      ],
+      "options": {
+        "n": 3,
+        "seed": 42
+      }
+    }
+  ],
+  "files": {
+    "glb": "supply-vault.glb",
+    "obj": "supply-vault.obj",
+    "mtl": "supply-vault.mtl",
+    "json": "supply-vault.json",
+    "plan": "supply-vault-plan.svg"
+  },
+  "unity": {
+    "importFormat": "glTF 2.0 binary (.glb) or Wavefront (.obj)",
+    "recommendedScale": 1,
+    "notes": [
+      "1 Unity unit = 1 metre; one grid square = 1.5 m; floor surface sits at y = 0.",
+      "For GLB use glTFast (com.unity.cloud.gltfast) or UnityGLTF; OBJ+MTL imports natively.",
+      "Lights are listed in this manifest rather than baked into the mesh — place Point lights at the given positions.",
+      "Door entries give the opening centre, clear width and the direction it faces."
+    ]
+  },
+  "mesh": {
+    "triangles": 2932,
+    "glbBytes": 242012
+  }
+}

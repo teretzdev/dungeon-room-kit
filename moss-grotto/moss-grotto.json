@@ -1,0 +1,310 @@
+{
+  "schema": "dungeon-archive.room/1",
+  "slug": "moss-grotto",
+  "name": "Moss Grotto",
+  "category": "Caverns",
+  "description": "A rough natural pocket of mossy stone and shallow water, crowded with green crystal formations and stalagmites.",
+  "units": {
+    "grid": 1.5,
+    "wallHeight": 3,
+    "floorThickness": 0.3,
+    "wallThickness": 0.32
+  },
+  "grid": {
+    "w": 10,
+    "h": 9,
+    "cell": 1.5
+  },
+  "footprint": {
+    "width": 15,
+    "depth": 13.5,
+    "height": 3,
+    "squares": 65,
+    "squareMetres": 146.3
+  },
+  "shape": "rectilinear",
+  "spawn": {
+    "x": -0.9,
+    "y": 0,
+    "z": 4.35,
+    "facing": 0
+  },
+  "doors": [
+    {
+      "id": "N1",
+      "side": "N",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        -0.75,
+        0,
+        -6.75
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "E2",
+      "side": "E",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        7.5,
+        0,
+        0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "id": "L1",
+      "color": "#5fe0a8",
+      "intensity": 9,
+      "distance": 10,
+      "position": [
+        0,
+        2.2,
+        0.45
+      ]
+    },
+    {
+      "id": "L2",
+      "color": "#4dffa0",
+      "intensity": 8,
+      "distance": 6,
+      "position": [
+        -3.9,
+        1.5,
+        -0.3
+      ]
+    },
+    {
+      "id": "L3",
+      "color": "#4dffa0",
+      "intensity": 8,
+      "distance": 6,
+      "position": [
+        3.6,
+        1.5,
+        3.15
+      ]
+    },
+    {
+      "id": "L4",
+      "color": "#8fb6ff",
+      "intensity": 8,
+      "distance": 7,
+      "position": [
+        -0.6,
+        2.2,
+        4.95
+      ]
+    }
+  ],
+  "props": [
+    {
+      "type": "pool",
+      "grid": {
+        "x": 5,
+        "z": 4.8
+      },
+      "position": [
+        0,
+        0,
+        0.45
+      ],
+      "options": {
+        "r": 1.2,
+        "mat": "water",
+        "ring": "moss"
+      }
+    },
+    {
+      "type": "crystal",
+      "grid": {
+        "x": 2.4,
+        "z": 4.3
+      },
+      "position": [
+        -3.9,
+        0,
+        -0.3
+      ],
+      "options": {
+        "seed": 11,
+        "n": 5
+      }
+    },
+    {
+      "type": "crystal",
+      "grid": {
+        "x": 7.6,
+        "z": 3.4
+      },
+      "position": [
+        3.9,
+        0,
+        -1.65
+      ],
+      "options": {
+        "seed": 23,
+        "n": 4
+      }
+    },
+    {
+      "type": "crystal",
+      "grid": {
+        "x": 6.9,
+        "z": 6.9
+      },
+      "position": [
+        2.85,
+        0,
+        3.6
+      ],
+      "options": {
+        "seed": 31,
+        "n": 4
+      }
+    },
+    {
+      "type": "stalagmite",
+      "grid": {
+        "x": 1.7,
+        "z": 6.4
+      },
+      "position": [
+        -4.95,
+        0,
+        2.85
+      ],
+      "options": {
+        "h": 1.7
+      }
+    },
+    {
+      "type": "stalagmite",
+      "grid": {
+        "x": 7.2,
+        "z": 7.2
+      },
+      "position": [
+        3.3,
+        0,
+        4.05
+      ],
+      "options": {
+        "h": 1.3
+      }
+    },
+    {
+      "type": "stalagmite",
+      "grid": {
+        "x": 3.2,
+        "z": 2.2
+      },
+      "position": [
+        -2.7,
+        0,
+        -3.45
+      ],
+      "options": {
+        "h": 1.1,
+        "r": 0.3
+      }
+    },
+    {
+      "type": "rubble",
+      "grid": {
+        "x": 7.1,
+        "z": 5.5
+      },
+      "position": [
+        3.15,
+        0,
+        1.5
+      ],
+      "options": {
+        "radius": 1,
+        "n": 8,
+        "seed": 17
+      }
+    },
+    {
+      "type": "rubble",
+      "grid": {
+        "x": 5.4,
+        "z": 7.4
+      },
+      "position": [
+        0.6,
+        0,
+        4.35
+      ],
+      "options": {
+        "radius": 0.9,
+        "n": 7,
+        "seed": 19
+      }
+    },
+    {
+      "type": "rubble",
+      "grid": {
+        "x": 2.7,
+        "z": 7
+      },
+      "position": [
+        -3.45,
+        0,
+        3.75
+      ],
+      "options": {
+        "radius": 0.7,
+        "n": 5,
+        "seed": 29
+      }
+    },
+    {
+      "type": "candle",
+      "grid": {
+        "x": 3.6,
+        "z": 4
+      },
+      "position": [
+        -2.1,
+        0,
+        -0.75
+      ],
+      "options": {}
+    }
+  ],
+  "files": {
+    "glb": "moss-grotto.glb",
+    "obj": "moss-grotto.obj",
+    "mtl": "moss-grotto.mtl",
+    "json": "moss-grotto.json",
+    "plan": "moss-grotto-plan.svg"
+  },
+  "unity": {
+    "importFormat": "glTF 2.0 binary (.glb) or Wavefront (.obj)",
+    "recommendedScale": 1,
+    "notes": [
+      "1 Unity unit = 1 metre; one grid square = 1.5 m; floor surface sits at y = 0.",
+      "For GLB use glTFast (com.unity.cloud.gltfast) or UnityGLTF; OBJ+MTL imports natively.",
+      "Lights are listed in this manifest rather than baked into the mesh — place Point lights at the given positions.",
+      "Door entries give the opening centre, clear width and the direction it faces."
+    ]
+  },
+  "mesh": {
+    "triangles": 4306,
+    "glbBytes": 365260
+  }
+}

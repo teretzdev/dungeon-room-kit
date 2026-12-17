@@ -1,0 +1,92 @@
+{
+  "schema": "dungeon-archive.layout/1",
+  "name": "Crossroads, Ember Bath & Crimson Descent",
+  "description": "Three rooms joined through their 3 m doorways: the Ember Bath opens into the west gate of the Crossroads Chamber, and the Crimson Descent runs north from the north gate.",
+  "units": "metres",
+  "cell": 1.5,
+  "rotation": "degrees clockwise when seen from above",
+  "bounds": {
+    "minX": -29.25,
+    "maxX": 8.25,
+    "minZ": -26.25,
+    "maxZ": 8.25
+  },
+  "rooms": [
+    {
+      "slug": "crossroads",
+      "offset": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "bounds": {
+        "minX": -8.25,
+        "maxX": 8.25,
+        "minZ": -8.25,
+        "maxZ": 8.25
+      }
+    },
+    {
+      "slug": "ember-bath",
+      "offset": [
+        -18.75,
+        -0.75
+      ],
+      "rotation": 180,
+      "bounds": {
+        "minX": -29.25,
+        "maxX": -8.25,
+        "minZ": -9.75,
+        "maxZ": 8.25
+      }
+    },
+    {
+      "slug": "crimson-descent",
+      "offset": [
+        0,
+        -17.25
+      ],
+      "rotation": 0,
+      "bounds": {
+        "minX": -6.75,
+        "maxX": 6.75,
+        "minZ": -26.25,
+        "maxZ": -8.25
+      }
+    }
+  ],
+  "links": [
+    {
+      "a": {
+        "slug": "ember-bath",
+        "door": "W2"
+      },
+      "b": {
+        "slug": "crossroads",
+        "door": "W3"
+      },
+      "position": [
+        -8.25,
+        0,
+        -0.75
+      ],
+      "width": 3
+    },
+    {
+      "a": {
+        "slug": "crimson-descent",
+        "door": "S2"
+      },
+      "b": {
+        "slug": "crossroads",
+        "door": "N1"
+      },
+      "position": [
+        -0.75,
+        0,
+        -8.25
+      ],
+      "width": 3
+    }
+  ]
+}

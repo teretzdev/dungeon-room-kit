@@ -1,0 +1,262 @@
+{
+  "schema": "dungeon-archive.room/1",
+  "slug": "arcane-circle",
+  "name": "The Arcane Circle",
+  "category": "Sanctums",
+  "description": "A domed ritual chamber with a raised stone ring set into the floor. Four standing stones mark the quarters.",
+  "units": {
+    "grid": 1.5,
+    "wallHeight": 3,
+    "floorThickness": 0.3,
+    "wallThickness": 0.32
+  },
+  "grid": {
+    "w": 12,
+    "h": 11,
+    "cell": 1.5
+  },
+  "footprint": {
+    "width": 18,
+    "depth": 16.5,
+    "height": 3,
+    "squares": 63,
+    "squareMetres": 141.8
+  },
+  "shape": "round",
+  "spawn": {
+    "x": 6.6,
+    "y": 0,
+    "z": 0,
+    "facing": 270
+  },
+  "doors": [
+    {
+      "id": "E1",
+      "side": "E",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        9,
+        0,
+        0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "id": "L1",
+      "color": "#cfe2ff",
+      "intensity": 18,
+      "distance": 15,
+      "position": [
+        -0.75,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "L2",
+      "color": "#ffb066",
+      "intensity": 9,
+      "distance": 8,
+      "position": [
+        5.4,
+        2.2,
+        0
+      ]
+    },
+    {
+      "id": "L3",
+      "color": "#46c8ff",
+      "intensity": 10,
+      "distance": 7,
+      "position": [
+        -0.75,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "props": [
+    {
+      "type": "pool",
+      "grid": {
+        "x": 5.5,
+        "z": 5.5
+      },
+      "position": [
+        -0.75,
+        0,
+        0
+      ],
+      "options": {
+        "r": 1.95,
+        "mat": "pit"
+      }
+    },
+    {
+      "type": "ring",
+      "grid": {
+        "x": 5.5,
+        "z": 5.5
+      },
+      "position": [
+        -0.75,
+        0,
+        0
+      ],
+      "options": {
+        "r": 2.5,
+        "h": 0.36,
+        "thick": 0.5,
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "glowRing",
+      "grid": {
+        "x": 5.5,
+        "z": 5.5
+      },
+      "position": [
+        -0.75,
+        0,
+        0
+      ],
+      "options": {
+        "r": 1.4,
+        "mat": "cyan",
+        "y0": -0.1
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 7.833452377915607,
+        "z": 7.833452377915607
+      },
+      "position": [
+        2.75,
+        0,
+        3.5
+      ],
+      "options": {
+        "h": 2.9
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 3.1665476220843933,
+        "z": 7.833452377915607
+      },
+      "position": [
+        -4.25,
+        0,
+        3.5
+      ],
+      "options": {
+        "h": 2.9
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 3.166547622084393,
+        "z": 3.1665476220843933
+      },
+      "position": [
+        -4.25,
+        0,
+        -3.5
+      ],
+      "options": {
+        "h": 2.9
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 7.833452377915606,
+        "z": 3.166547622084393
+      },
+      "position": [
+        2.75,
+        0,
+        -3.5
+      ],
+      "options": {
+        "h": 2.9
+      }
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 10.2,
+        "z": 4.6
+      },
+      "position": [
+        6.3,
+        0,
+        -1.35
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 10.2,
+        "z": 6.4
+      },
+      "position": [
+        6.3,
+        0,
+        1.35
+      ],
+      "options": {}
+    },
+    {
+      "type": "rubble",
+      "grid": {
+        "x": 3.6,
+        "z": 7.8
+      },
+      "position": [
+        -3.6,
+        0,
+        3.45
+      ],
+      "options": {
+        "radius": 0.7,
+        "n": 6,
+        "seed": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "arcane-circle.glb",
+    "obj": "arcane-circle.obj",
+    "mtl": "arcane-circle.mtl",
+    "json": "arcane-circle.json",
+    "plan": "arcane-circle-plan.svg"
+  },
+  "unity": {
+    "importFormat": "glTF 2.0 binary (.glb) or Wavefront (.obj)",
+    "recommendedScale": 1,
+    "notes": [
+      "1 Unity unit = 1 metre; one grid square = 1.5 m; floor surface sits at y = 0.",
+      "For GLB use glTFast (com.unity.cloud.gltfast) or UnityGLTF; OBJ+MTL imports natively.",
+      "Lights are listed in this manifest rather than baked into the mesh — place Point lights at the given positions.",
+      "Door entries give the opening centre, clear width and the direction it faces."
+    ]
+  },
+  "mesh": {
+    "triangles": 4732,
+    "glbBytes": 391988
+  }
+}
