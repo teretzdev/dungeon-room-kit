@@ -1,0 +1,1086 @@
+{
+  "schema": "dungeon-archive.index/2",
+  "cell": 1.5,
+  "wallHeight": 3,
+  "layout": "sample-layout.json",
+  "rooms": [
+    {
+      "slug": "stair-hall",
+      "name": "Long Stair Hall",
+      "category": "Halls",
+      "accent": "#e0a458",
+      "blurb": "A pillared processional hall between two stair flights. Braziers light a red runner, and tapestries hang between the columns.",
+      "grid": {
+        "w": 9,
+        "h": 15,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 13.5,
+        "depth": 22.5,
+        "height": 3,
+        "squares": 93,
+        "squareMetres": 209.3
+      },
+      "shape": "rectilinear",
+      "doors": 2,
+      "doorways": [
+        {
+          "id": "N1",
+          "side": "N",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            0,
+            0,
+            -11.25
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "S2",
+          "side": "S",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            0,
+            0,
+            11.25
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "props": 16,
+      "lights": 4,
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 3.15,
+        "facing": 0
+      },
+      "files": {
+        "glb": "stair-hall/stair-hall.glb",
+        "obj": "stair-hall/stair-hall.obj",
+        "mtl": "stair-hall/stair-hall.mtl",
+        "json": "stair-hall/stair-hall.json",
+        "plan": "stair-hall/stair-hall-plan.svg"
+      },
+      "mesh": {
+        "triangles": 5088,
+        "glbBytes": 422816
+      }
+    },
+    {
+      "slug": "emerald-font",
+      "name": "Font of the Green Star",
+      "category": "Sanctums",
+      "accent": "#39e0a0",
+      "blurb": "A round sanctum built around a glowing emerald pool. Six columns ring the water and crystal growths crowd the outer wall.",
+      "grid": {
+        "w": 13,
+        "h": 13,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 19.5,
+        "depth": 19.5,
+        "height": 3,
+        "squares": 69,
+        "squareMetres": 155.3
+      },
+      "shape": "round",
+      "doors": 1,
+      "doorways": [
+        {
+          "id": "S1",
+          "side": "S",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            0,
+            0,
+            9.75
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "props": 16,
+      "lights": 4,
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 7.35,
+        "facing": 0
+      },
+      "files": {
+        "glb": "emerald-font/emerald-font.glb",
+        "obj": "emerald-font/emerald-font.obj",
+        "mtl": "emerald-font/emerald-font.mtl",
+        "json": "emerald-font/emerald-font.json",
+        "plan": "emerald-font/emerald-font-plan.svg"
+      },
+      "mesh": {
+        "triangles": 5474,
+        "glbBytes": 451236
+      }
+    },
+    {
+      "slug": "arcane-circle",
+      "name": "The Arcane Circle",
+      "category": "Sanctums",
+      "accent": "#7fb2ff",
+      "blurb": "A domed ritual chamber with a raised stone ring set into the floor. Four standing stones mark the quarters.",
+      "grid": {
+        "w": 12,
+        "h": 11,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 18,
+        "depth": 16.5,
+        "height": 3,
+        "squares": 63,
+        "squareMetres": 141.8
+      },
+      "shape": "round",
+      "doors": 1,
+      "doorways": [
+        {
+          "id": "E1",
+          "side": "E",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            9,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "props": 10,
+      "lights": 3,
+      "spawn": {
+        "x": 6.6,
+        "y": 0,
+        "z": 0,
+        "facing": 270
+      },
+      "files": {
+        "glb": "arcane-circle/arcane-circle.glb",
+        "obj": "arcane-circle/arcane-circle.obj",
+        "mtl": "arcane-circle/arcane-circle.mtl",
+        "json": "arcane-circle/arcane-circle.json",
+        "plan": "arcane-circle/arcane-circle-plan.svg"
+      },
+      "mesh": {
+        "triangles": 4732,
+        "glbBytes": 391988
+      }
+    },
+    {
+      "slug": "crossroads",
+      "name": "Crossroads Chamber",
+      "category": "Halls",
+      "accent": "#e0a458",
+      "blurb": "A four-way junction with gates on every wall, corner columns and a drain grate at the centre. Every corridor in the complex meets here.",
+      "grid": {
+        "w": 11,
+        "h": 11,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 16.5,
+        "depth": 16.5,
+        "height": 3,
+        "squares": 121,
+        "squareMetres": 272.3
+      },
+      "shape": "rectilinear",
+      "doors": 4,
+      "doorways": [
+        {
+          "id": "N1",
+          "side": "N",
+          "width": 3,
+          "cells": 2,
+          "position": [
+            -0.75,
+            0,
+            -8.25
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "S2",
+          "side": "S",
+          "width": 3,
+          "cells": 2,
+          "position": [
+            -0.75,
+            0,
+            8.25
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "W3",
+          "side": "W",
+          "width": 3,
+          "cells": 2,
+          "position": [
+            -8.25,
+            0,
+            -0.75
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "E4",
+          "side": "E",
+          "width": 3,
+          "cells": 2,
+          "position": [
+            8.25,
+            0,
+            -0.75
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "props": 14,
+      "lights": 5,
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 5.55,
+        "facing": 0
+      },
+      "files": {
+        "glb": "crossroads/crossroads.glb",
+        "obj": "crossroads/crossroads.obj",
+        "mtl": "crossroads/crossroads.mtl",
+        "json": "crossroads/crossroads.json",
+        "plan": "crossroads/crossroads-plan.svg"
+      },
+      "mesh": {
+        "triangles": 5768,
+        "glbBytes": 479364
+      }
+    },
+    {
+      "slug": "star-observatory",
+      "name": "Observatory of the Black Star",
+      "category": "Sanctums",
+      "accent": "#9fb4ff",
+      "blurb": "A wide obsidian rotunda under a field of inlaid stars. Eight columns hold the dome and an altar of pale light waits at the centre.",
+      "grid": {
+        "w": 13,
+        "h": 13,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 19.5,
+        "depth": 19.5,
+        "height": 3,
+        "squares": 83,
+        "squareMetres": 186.8
+      },
+      "shape": "round",
+      "doors": 1,
+      "doorways": [
+        {
+          "id": "W1",
+          "side": "W",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            -9.75,
+            0,
+            0
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ]
+        }
+      ],
+      "props": 14,
+      "lights": 4,
+      "spawn": {
+        "x": -6.15,
+        "y": 0,
+        "z": 0.15,
+        "facing": 90
+      },
+      "files": {
+        "glb": "star-observatory/star-observatory.glb",
+        "obj": "star-observatory/star-observatory.obj",
+        "mtl": "star-observatory/star-observatory.mtl",
+        "json": "star-observatory/star-observatory.json",
+        "plan": "star-observatory/star-observatory-plan.svg"
+      },
+      "mesh": {
+        "triangles": 5412,
+        "glbBytes": 438440
+      }
+    },
+    {
+      "slug": "obsidian-hex",
+      "name": "Obsidian Hex",
+      "category": "Chambers",
+      "accent": "#8f8fff",
+      "blurb": "A hexagonal vault floored in black stone, stacked with crates and lit by cold braziers. A low plinth waits in the middle.",
+      "grid": {
+        "w": 9,
+        "h": 11,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 13.5,
+        "depth": 16.5,
+        "height": 3,
+        "squares": 75,
+        "squareMetres": 168.8
+      },
+      "shape": "rectilinear",
+      "doors": 2,
+      "doorways": [
+        {
+          "id": "N1",
+          "side": "N",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            0,
+            0,
+            -8.25
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "S2",
+          "side": "S",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            0,
+            0,
+            8.25
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "props": 12,
+      "lights": 3,
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 5.55,
+        "facing": 0
+      },
+      "files": {
+        "glb": "obsidian-hex/obsidian-hex.glb",
+        "obj": "obsidian-hex/obsidian-hex.obj",
+        "mtl": "obsidian-hex/obsidian-hex.mtl",
+        "json": "obsidian-hex/obsidian-hex.json",
+        "plan": "obsidian-hex/obsidian-hex-plan.svg"
+      },
+      "mesh": {
+        "triangles": 5312,
+        "glbBytes": 439688
+      }
+    },
+    {
+      "slug": "store-room",
+      "name": "Supply Store",
+      "category": "Utility",
+      "accent": "#c9a15a",
+      "blurb": "A plank-floored store room: a long trestle table, stacked crates, barrels and sacks of grain lit by a hanging lantern.",
+      "grid": {
+        "w": 8,
+        "h": 7,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 12,
+        "depth": 10.5,
+        "height": 3,
+        "squares": 56,
+        "squareMetres": 126
+      },
+      "shape": "rectilinear",
+      "doors": 2,
+      "doorways": [
+        {
+          "id": "N1",
+          "side": "N",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            -0.75,
+            0,
+            -5.25
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "E2",
+          "side": "E",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            6,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "props": 11,
+      "lights": 2,
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 3.45,
+        "facing": 0
+      },
+      "files": {
+        "glb": "store-room/store-room.glb",
+        "obj": "store-room/store-room.obj",
+        "mtl": "store-room/store-room.mtl",
+        "json": "store-room/store-room.json",
+        "plan": "store-room/store-room-plan.svg"
+      },
+      "mesh": {
+        "triangles": 3220,
+        "glbBytes": 265804
+      }
+    },
+    {
+      "slug": "moss-grotto",
+      "name": "Moss Grotto",
+      "category": "Caverns",
+      "accent": "#6fbf73",
+      "blurb": "A rough natural pocket of mossy stone and shallow water, crowded with green crystal formations and stalagmites.",
+      "grid": {
+        "w": 10,
+        "h": 9,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 15,
+        "depth": 13.5,
+        "height": 3,
+        "squares": 65,
+        "squareMetres": 146.3
+      },
+      "shape": "rectilinear",
+      "doors": 2,
+      "doorways": [
+        {
+          "id": "N1",
+          "side": "N",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            -0.75,
+            0,
+            -6.75
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "E2",
+          "side": "E",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            7.5,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "props": 11,
+      "lights": 4,
+      "spawn": {
+        "x": -0.9,
+        "y": 0,
+        "z": 4.35,
+        "facing": 0
+      },
+      "files": {
+        "glb": "moss-grotto/moss-grotto.glb",
+        "obj": "moss-grotto/moss-grotto.obj",
+        "mtl": "moss-grotto/moss-grotto.mtl",
+        "json": "moss-grotto/moss-grotto.json",
+        "plan": "moss-grotto/moss-grotto-plan.svg"
+      },
+      "mesh": {
+        "triangles": 4306,
+        "glbBytes": 365260
+      }
+    },
+    {
+      "slug": "ember-bath",
+      "name": "The Ember Bath",
+      "category": "Halls",
+      "accent": "#4fd8f0",
+      "blurb": "A great tiled bath hall: glowing blue channels run through the floor, and a red carpet passes ranks of braziers along the east wall.",
+      "grid": {
+        "w": 14,
+        "h": 12,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 21,
+        "depth": 18,
+        "height": 3,
+        "squares": 168,
+        "squareMetres": 378
+      },
+      "shape": "rectilinear",
+      "doors": 2,
+      "doorways": [
+        {
+          "id": "N1",
+          "side": "N",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            8.25,
+            0,
+            -9
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "W2",
+          "side": "W",
+          "width": 3,
+          "cells": 2,
+          "position": [
+            -10.5,
+            0,
+            0
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ]
+        }
+      ],
+      "props": 15,
+      "lights": 6,
+      "spawn": {
+        "x": 8.25,
+        "y": 0,
+        "z": 6.75,
+        "facing": 0
+      },
+      "files": {
+        "glb": "ember-bath/ember-bath.glb",
+        "obj": "ember-bath/ember-bath.obj",
+        "mtl": "ember-bath/ember-bath.mtl",
+        "json": "ember-bath/ember-bath.json",
+        "plan": "ember-bath/ember-bath-plan.svg"
+      },
+      "mesh": {
+        "triangles": 6794,
+        "glbBytes": 565792
+      }
+    },
+    {
+      "slug": "crimson-descent",
+      "name": "Crimson Descent",
+      "category": "Sanctums",
+      "accent": "#e0574f",
+      "blurb": "A crimson-carpeted approach to a round altar dais, flanked by statues and lit by a double row of braziers.",
+      "grid": {
+        "w": 9,
+        "h": 12,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 13.5,
+        "depth": 18,
+        "height": 3,
+        "squares": 83,
+        "squareMetres": 186.8
+      },
+      "shape": "rectilinear",
+      "doors": 2,
+      "doorways": [
+        {
+          "id": "N1",
+          "side": "N",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            0,
+            0,
+            -9
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "S2",
+          "side": "S",
+          "width": 3,
+          "cells": 2,
+          "position": [
+            -0.75,
+            0,
+            9
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "props": 13,
+      "lights": 6,
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 6.9,
+        "facing": 0
+      },
+      "files": {
+        "glb": "crimson-descent/crimson-descent.glb",
+        "obj": "crimson-descent/crimson-descent.obj",
+        "mtl": "crimson-descent/crimson-descent.mtl",
+        "json": "crimson-descent/crimson-descent.json",
+        "plan": "crimson-descent/crimson-descent-plan.svg"
+      },
+      "mesh": {
+        "triangles": 4996,
+        "glbBytes": 413548
+      }
+    },
+    {
+      "slug": "barracks",
+      "name": "Barracks & Mess",
+      "category": "Utility",
+      "accent": "#d8a05c",
+      "blurb": "A plank-floored bunk room with four beds, two trestle tables and hanging lanterns. The garrison eats and sleeps here.",
+      "grid": {
+        "w": 10,
+        "h": 9,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 15,
+        "depth": 13.5,
+        "height": 3,
+        "squares": 90,
+        "squareMetres": 202.5
+      },
+      "shape": "rectilinear",
+      "doors": 2,
+      "doorways": [
+        {
+          "id": "N1",
+          "side": "N",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            -0.75,
+            0,
+            -6.75
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "E2",
+          "side": "E",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            7.5,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "props": 16,
+      "lights": 3,
+      "spawn": {
+        "x": -0.6,
+        "y": 0,
+        "z": 5.55,
+        "facing": 0
+      },
+      "files": {
+        "glb": "barracks/barracks.glb",
+        "obj": "barracks/barracks.obj",
+        "mtl": "barracks/barracks.mtl",
+        "json": "barracks/barracks.json",
+        "plan": "barracks/barracks-plan.svg"
+      },
+      "mesh": {
+        "triangles": 3628,
+        "glbBytes": 309168
+      }
+    },
+    {
+      "slug": "void-shaft",
+      "name": "Void Shaft",
+      "category": "Caverns",
+      "accent": "#6c7ba8",
+      "blurb": "A narrow stone passage split by a bottomless shaft. A single-cell bridge crosses the dark, watched by braziers on either ledge.",
+      "grid": {
+        "w": 5,
+        "h": 14,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 7.5,
+        "depth": 21,
+        "height": 3,
+        "squares": 70,
+        "squareMetres": 157.5
+      },
+      "shape": "rectilinear",
+      "doors": 2,
+      "doorways": [
+        {
+          "id": "N1",
+          "side": "N",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            0,
+            0,
+            -10.5
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "S2",
+          "side": "S",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            0,
+            0,
+            10.5
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "props": 8,
+      "lights": 3,
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 8.1,
+        "facing": 0
+      },
+      "files": {
+        "glb": "void-shaft/void-shaft.glb",
+        "obj": "void-shaft/void-shaft.obj",
+        "mtl": "void-shaft/void-shaft.mtl",
+        "json": "void-shaft/void-shaft.json",
+        "plan": "void-shaft/void-shaft-plan.svg"
+      },
+      "mesh": {
+        "triangles": 3384,
+        "glbBytes": 280168
+      }
+    },
+    {
+      "slug": "supply-vault",
+      "name": "Supply Vault",
+      "category": "Utility",
+      "accent": "#c9a15a",
+      "blurb": "An L-shaped store off the north-east corridor: a long table under a lantern, barrels along the wall and crates stacked in the lower arm.",
+      "grid": {
+        "w": 9,
+        "h": 7,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 13.5,
+        "depth": 10.5,
+        "height": 3,
+        "squares": 47,
+        "squareMetres": 105.8
+      },
+      "shape": "rectilinear",
+      "doors": 2,
+      "doorways": [
+        {
+          "id": "E1",
+          "side": "E",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            6.75,
+            0,
+            -3
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "S2",
+          "side": "S",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            -4.5,
+            0,
+            5.25
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "props": 11,
+      "lights": 2,
+      "spawn": {
+        "x": -4.5,
+        "y": 0,
+        "z": 3.15,
+        "facing": 0
+      },
+      "files": {
+        "glb": "supply-vault/supply-vault.glb",
+        "obj": "supply-vault/supply-vault.obj",
+        "mtl": "supply-vault/supply-vault.mtl",
+        "json": "supply-vault/supply-vault.json",
+        "plan": "supply-vault/supply-vault-plan.svg"
+      },
+      "mesh": {
+        "triangles": 2932,
+        "glbBytes": 242012
+      }
+    },
+    {
+      "slug": "collapsed-passage",
+      "name": "Collapsed Passage",
+      "category": "Caverns",
+      "accent": "#6fbf73",
+      "blurb": "A rockfall has crushed this natural passage: broken columns, fallen slabs and a shallow sump, with the way through reduced to a rubble-strewn crawl.",
+      "grid": {
+        "w": 11,
+        "h": 9,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 16.5,
+        "depth": 13.5,
+        "height": 3,
+        "squares": 57,
+        "squareMetres": 128.3
+      },
+      "shape": "rectilinear",
+      "doors": 2,
+      "doorways": [
+        {
+          "id": "W1",
+          "side": "W",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            -8.25,
+            0,
+            0
+          ],
+          "normal": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "E2",
+          "side": "E",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            6.75,
+            0,
+            1.5
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "props": 11,
+      "lights": 3,
+      "spawn": {
+        "x": -6.15,
+        "y": 0,
+        "z": 0,
+        "facing": 90
+      },
+      "files": {
+        "glb": "collapsed-passage/collapsed-passage.glb",
+        "obj": "collapsed-passage/collapsed-passage.obj",
+        "mtl": "collapsed-passage/collapsed-passage.mtl",
+        "json": "collapsed-passage/collapsed-passage.json",
+        "plan": "collapsed-passage/collapsed-passage-plan.svg"
+      },
+      "mesh": {
+        "triangles": 4164,
+        "glbBytes": 353004
+      }
+    },
+    {
+      "slug": "shrine-alcove",
+      "name": "Shrine Alcove",
+      "category": "Sanctums",
+      "accent": "#8fdccb",
+      "blurb": "A small wayside shrine: a lit altar in an arched niche, statues at the threshold and a carpeted aisle between two braziers.",
+      "grid": {
+        "w": 7,
+        "h": 8,
+        "cell": 1.5
+      },
+      "footprint": {
+        "width": 10.5,
+        "depth": 12,
+        "height": 3,
+        "squares": 48,
+        "squareMetres": 108
+      },
+      "shape": "rectilinear",
+      "doors": 1,
+      "doorways": [
+        {
+          "id": "S1",
+          "side": "S",
+          "width": 1.5,
+          "cells": 1,
+          "position": [
+            0,
+            0,
+            6
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "props": 10,
+      "lights": 3,
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 3.9,
+        "facing": 0
+      },
+      "files": {
+        "glb": "shrine-alcove/shrine-alcove.glb",
+        "obj": "shrine-alcove/shrine-alcove.obj",
+        "mtl": "shrine-alcove/shrine-alcove.mtl",
+        "json": "shrine-alcove/shrine-alcove.json",
+        "plan": "shrine-alcove/shrine-alcove-plan.svg"
+      },
+      "mesh": {
+        "triangles": 2716,
+        "glbBytes": 231832
+      }
+    }
+  ]
+}

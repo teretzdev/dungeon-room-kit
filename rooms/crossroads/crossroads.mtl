@@ -1,0 +1,137 @@
+# Dungeon Archive Room Kit materials
+
+newmtl wall.trim
+Kd 0.212 0.230 0.263
+Ka 0 0 0
+Ks 0.000 0.000 0.000
+Ns 20
+Ke 0 0 0
+d 1
+illum 2
+
+newmtl wall
+Kd 0.366 0.388 0.437
+Ka 0 0 0
+Ks 0.000 0.000 0.000
+Ns 16
+Ke 0 0 0
+d 1
+illum 2
+
+newmtl stone.dark
+Kd 0.156 0.174 0.202
+Ka 0 0 0
+Ks 0.000 0.000 0.000
+Ns 8
+Ke 0 0 0
+d 1
+illum 2
+
+newmtl floor.stone.a
+Kd 0.296 0.318 0.355
+Ka 0 0 0
+Ks 0.030 0.030 0.030
+Ns 10
+Ke 0 0 0
+d 1
+illum 2
+
+newmtl floor.stone.b
+Kd 0.270 0.292 0.325
+Ka 0 0 0
+Ks 0.030 0.030 0.030
+Ns 10
+Ke 0 0 0
+d 1
+illum 2
+
+newmtl floor.stone.c
+Kd 0.325 0.347 0.388
+Ka 0 0 0
+Ks 0.040 0.040 0.040
+Ns 20
+Ke 0 0 0
+d 1
+illum 2
+
+newmtl pillar.dark
+Kd 0.256 0.274 0.307
+Ka 0 0 0
+Ks 0.000 0.000 0.000
+Ns 20
+Ke 0 0 0
+d 1
+illum 2
+
+newmtl pillar
+Kd 0.430 0.456 0.502
+Ka 0 0 0
+Ks 0.000 0.000 0.000
+Ns 30
+Ke 0 0 0
+d 1
+illum 2
+
+newmtl metal.dark
+Kd 0.184 0.202 0.227
+Ka 0 0 0
+Ks 0.700 0.700 0.700
+Ns 100
+Ke 0 0 0
+d 1
+illum 2
+
+newmtl metal
+Kd 0.362 0.388 0.426
+Ka 0 0 0
+Ks 0.800 0.800 0.800
+Ns 110
+Ke 0 0 0
+d 1
+illum 2
+
+newmtl gold
+Kd 0.716 0.560 0.198
+Ka 0 0 0
+Ks 0.900 0.900 0.900
+Ns 140
+Ke 0 0 0
+d 1
+illum 2
+
+newmtl ember
+Kd 1.000 0.540 0.248
+Ka 0 0 0
+Ks 0.000 0.000 0.000
+Ns 80
+Ke 1.000 0.366 0.091
+d 1
+illum 2
+
+newmtl wood
+Kd 0.415 0.296 0.188
+Ka 0 0 0
+Ks 0.000 0.000 0.000
+Ns 30
+Ke 0 0 0
+d 1
+illum 2
+
+newmtl wood.dark
+Kd 0.237 0.174 0.115
+Ka 0 0 0
+Ks 0.000 0.000 0.000
+Ns 20
+Ke 0 0 0
+d 1
+illum 2
+
+newmtl cloth.blue
+Kd 0.184 0.296 0.418
+Ka 0 0 0
+Ks 0.000 0.000 0.000
+Ns 0
+Ke 0 0 0
+d 1
+illum 2
+

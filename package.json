@@ -1,0 +1,22 @@
+{
+  "name": "dungeon-archive-room-kit",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Importable 3D room templates (glTF + OBJ) rebuilt from the dungeon map, with a three.js preview and a Unity importer.",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "verify": "node tools/verify.mjs",
+    "dev": "vite",
+    "preview": "vite preview",
+    "shots": "node tools/shots.mjs && python tools/contact_sheet.py",
+    "unity:pack": "node tools/unity-package.mjs"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "vite": "^7.1.0"
+  }
+}

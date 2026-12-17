@@ -1,0 +1,354 @@
+{
+  "schema": "dungeon-archive.room/1",
+  "slug": "emerald-font",
+  "name": "Font of the Green Star",
+  "category": "Sanctums",
+  "description": "A round sanctum built around a glowing emerald pool. Six columns ring the water and crystal growths crowd the outer wall.",
+  "units": {
+    "grid": 1.5,
+    "wallHeight": 3,
+    "floorThickness": 0.3,
+    "wallThickness": 0.32
+  },
+  "grid": {
+    "w": 13,
+    "h": 13,
+    "cell": 1.5
+  },
+  "footprint": {
+    "width": 19.5,
+    "depth": 19.5,
+    "height": 3,
+    "squares": 69,
+    "squareMetres": 155.3
+  },
+  "shape": "round",
+  "spawn": {
+    "x": 0,
+    "y": 0,
+    "z": 7.35,
+    "facing": 0
+  },
+  "doors": [
+    {
+      "id": "S1",
+      "side": "S",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        0,
+        0,
+        9.75
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "id": "L1",
+      "color": "#39f0a4",
+      "intensity": 11,
+      "distance": 12,
+      "position": [
+        0,
+        2.6,
+        -0.45
+      ]
+    },
+    {
+      "id": "L2",
+      "color": "#ffc07a",
+      "intensity": 9,
+      "distance": 8,
+      "position": [
+        0,
+        2.3,
+        6.15
+      ]
+    },
+    {
+      "id": "L3",
+      "color": "#59e0b0",
+      "intensity": 5,
+      "distance": 7,
+      "position": [
+        -5.85,
+        2.4,
+        -0.45
+      ]
+    },
+    {
+      "id": "L4",
+      "color": "#59e0b0",
+      "intensity": 5,
+      "distance": 7,
+      "position": [
+        5.85,
+        2.4,
+        -0.45
+      ]
+    }
+  ],
+  "props": [
+    {
+      "type": "pool",
+      "grid": {
+        "x": 6.5,
+        "z": 6.2
+      },
+      "position": [
+        0,
+        0,
+        -0.45
+      ],
+      "options": {
+        "r": 1.55,
+        "mat": "emerald",
+        "ring": "emerald"
+      }
+    },
+    {
+      "type": "glowRing",
+      "grid": {
+        "x": 6.5,
+        "z": 6.2
+      },
+      "position": [
+        0,
+        0,
+        -0.45
+      ],
+      "options": {
+        "r": 2.75,
+        "mat": "emerald"
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 10.25,
+        "z": 6.2
+      },
+      "position": [
+        5.63,
+        0,
+        -0.45
+      ],
+      "options": {
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 8.375,
+        "z": 9.447595264191644
+      },
+      "position": [
+        2.81,
+        0,
+        4.42
+      ],
+      "options": {
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 4.625000000000001,
+        "z": 9.447595264191644
+      },
+      "position": [
+        -2.81,
+        0,
+        4.42
+      ],
+      "options": {
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 2.75,
+        "z": 6.200000000000001
+      },
+      "position": [
+        -5.63,
+        0,
+        -0.45
+      ],
+      "options": {
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 4.624999999999998,
+        "z": 2.952404735808356
+      },
+      "position": [
+        -2.81,
+        0,
+        -5.32
+      ],
+      "options": {
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 8.375,
+        "z": 2.9524047358083556
+      },
+      "position": [
+        2.81,
+        0,
+        -5.32
+      ],
+      "options": {
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "crystal",
+      "grid": {
+        "x": 8.762741699796953,
+        "z": 8.462741699796952
+      },
+      "position": [
+        3.39,
+        0,
+        2.94
+      ],
+      "options": {
+        "seed": 45
+      }
+    },
+    {
+      "type": "crystal",
+      "grid": {
+        "x": 4.237258300203048,
+        "z": 8.462741699796952
+      },
+      "position": [
+        -3.39,
+        0,
+        2.94
+      ],
+      "options": {
+        "seed": 135
+      }
+    },
+    {
+      "type": "crystal",
+      "grid": {
+        "x": 4.237258300203047,
+        "z": 3.937258300203048
+      },
+      "position": [
+        -3.39,
+        0,
+        -3.84
+      ],
+      "options": {
+        "seed": 225
+      }
+    },
+    {
+      "type": "crystal",
+      "grid": {
+        "x": 8.762741699796951,
+        "z": 3.9372583002030477
+      },
+      "position": [
+        3.39,
+        0,
+        -3.84
+      ],
+      "options": {
+        "seed": 315
+      }
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 5.9,
+        "z": 9.4
+      },
+      "position": [
+        -0.9,
+        0,
+        4.35
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 7.1,
+        "z": 9.4
+      },
+      "position": [
+        0.9,
+        0,
+        4.35
+      ],
+      "options": {}
+    },
+    {
+      "type": "candle",
+      "grid": {
+        "x": 4.9,
+        "z": 9.9
+      },
+      "position": [
+        -2.4,
+        0,
+        5.1
+      ],
+      "options": {}
+    },
+    {
+      "type": "candle",
+      "grid": {
+        "x": 8.1,
+        "z": 9.9
+      },
+      "position": [
+        2.4,
+        0,
+        5.1
+      ],
+      "options": {}
+    }
+  ],
+  "files": {
+    "glb": "emerald-font.glb",
+    "obj": "emerald-font.obj",
+    "mtl": "emerald-font.mtl",
+    "json": "emerald-font.json",
+    "plan": "emerald-font-plan.svg"
+  },
+  "unity": {
+    "importFormat": "glTF 2.0 binary (.glb) or Wavefront (.obj)",
+    "recommendedScale": 1,
+    "notes": [
+      "1 Unity unit = 1 metre; one grid square = 1.5 m; floor surface sits at y = 0.",
+      "For GLB use glTFast (com.unity.cloud.gltfast) or UnityGLTF; OBJ+MTL imports natively.",
+      "Lights are listed in this manifest rather than baked into the mesh — place Point lights at the given positions.",
+      "Door entries give the opening centre, clear width and the direction it faces."
+    ]
+  },
+  "mesh": {
+    "triangles": 5474,
+    "glbBytes": 451236
+  }
+}

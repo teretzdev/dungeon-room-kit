@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dungeon Archive · Room Kit</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <aside id="sidebar">
+        <div class="brand">
+          <div class="brand-mark">DA</div>
+          <div class="brand-text">
+            <h1>Dungeon Archive</h1>
+            <p>room kit · <span id="room-count">15</span> templates</p>
+          </div>
+        </div>
+
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4 4" /></svg>
+          <input id="search" type="search" placeholder="Filter rooms" autocomplete="off" />
+        </label>
+
+        <nav id="room-list" aria-label="Rooms"></nav>
+
+        <div class="sidebar-foot">
+          <span class="foot-dot"></span>
+          <span>glTF 2.0 · OBJ · Unity-ready</span>
+        </div>
+      </aside>
+
+      <main id="stage">
+        <canvas id="view"></canvas>
+
+        <div class="topbar">
+          <div class="room-head">
+            <p class="eyebrow" id="room-index">Room —</p>
+            <h2 id="room-name">Loading…</h2>
+            <p class="blurb" id="room-blurb"></p>
+          </div>
+
+          <div class="topbar-right">
+            <div class="tabs" role="tablist" aria-label="View">
+              <button class="tab is-active" data-view="model" role="tab">3D</button>
+              <button class="tab" data-view="plan" role="tab">Plan</button>
+            </div>
+            <div class="tools">
+              <button class="tool" id="btn-top">Top</button>
+              <button class="tool" id="btn-reset">Reset</button>
+              <button class="tool is-on" id="btn-gizmos">Gizmos</button>
+              <button class="tool" id="btn-wire">Wire</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="plan-panel">
+          <img id="plan-image" alt="Top-down floor plan" />
+        </div>
+
+        <div class="viewport-hint">drag to orbit · scroll to zoom · right-drag to pan</div>
+
+        <div id="loading" class="loading">
+          <span class="spinner"></span>
+          <span id="loading-text">Loading room…</span>
+        </div>
+
+        <div id="toast" class="toast" hidden></div>
+      </main>
+
+      <aside id="inspector">
+        <div class="insp-head">
+          <span>Room data</span>
+          <span class="shape-tag" id="shape-tag">—</span>
+        </div>
+
+        <dl class="stats">
+          <div><dt>Footprint</dt><dd id="st-size">—</dd></div>
+          <div><dt>Floor area</dt><dd id="st-area">—</dd></div>
+          <div><dt>Grid</dt><dd id="st-grid">—</dd></div>
+          <div><dt>Doorways</dt><dd id="st-doors">—</dd></div>
+          <div><dt>Triangles</dt><dd id="st-tris">—</dd></div>
+        </dl>
+
+        <section>
+          <h3>Doorways</h3>
+          <ul class="door-list" id="door-list"></ul>
+        </section>
+
+        <section>
+          <h3>Spawn point</h3>
+          <p class="mono" id="spawn-info">—</p>
+        </section>
+
+        <section>
+          <h3>Import</h3>
+          <div class="downloads">
+            <a class="dl" id="dl-glb" download>glTF<span>.glb</span></a>
+            <a class="dl" id="dl-obj" download>Wavefront<span>.obj</span></a>
+            <a class="dl" id="dl-json" download>Manifest<span>.json</span></a>
+            <a class="dl" id="dl-plan" download>Plan<span>.svg</span></a>
+          </div>
+        </section>
+
+        <section class="unity-note">
+          <h3>Unity import</h3>
+          <p>1 unit = 1 m · floor at y = 0 · one grid square = 1.5 m. Add glTFast or UnityGLTF for the .glb, or drop the .obj straight in.</p>
+        </section>
+      </aside>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

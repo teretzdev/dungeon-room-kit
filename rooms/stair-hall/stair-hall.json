@@ -1,0 +1,362 @@
+{
+  "schema": "dungeon-archive.room/1",
+  "slug": "stair-hall",
+  "name": "Long Stair Hall",
+  "category": "Halls",
+  "description": "A pillared processional hall between two stair flights. Braziers light a red runner, and tapestries hang between the columns.",
+  "units": {
+    "grid": 1.5,
+    "wallHeight": 3,
+    "floorThickness": 0.3,
+    "wallThickness": 0.32
+  },
+  "grid": {
+    "w": 9,
+    "h": 15,
+    "cell": 1.5
+  },
+  "footprint": {
+    "width": 13.5,
+    "depth": 22.5,
+    "height": 3,
+    "squares": 93,
+    "squareMetres": 209.3
+  },
+  "shape": "rectilinear",
+  "spawn": {
+    "x": 0,
+    "y": 0,
+    "z": 3.15,
+    "facing": 0
+  },
+  "doors": [
+    {
+      "id": "N1",
+      "side": "N",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        0,
+        0,
+        -11.25
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "S2",
+      "side": "S",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        0,
+        0,
+        11.25
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "id": "L1",
+      "color": "#ffb066",
+      "intensity": 26,
+      "distance": 11,
+      "position": [
+        0,
+        2.5,
+        -6.45
+      ]
+    },
+    {
+      "id": "L2",
+      "color": "#ffa257",
+      "intensity": 18,
+      "distance": 9,
+      "position": [
+        -4.35,
+        2.6,
+        0
+      ]
+    },
+    {
+      "id": "L3",
+      "color": "#ffa257",
+      "intensity": 18,
+      "distance": 9,
+      "position": [
+        4.35,
+        2.6,
+        3.15
+      ]
+    },
+    {
+      "id": "L4",
+      "color": "#ffb066",
+      "intensity": 20,
+      "distance": 9,
+      "position": [
+        0,
+        2.5,
+        7.65
+      ]
+    }
+  ],
+  "props": [
+    {
+      "type": "stairs",
+      "grid": {
+        "x": 4.5,
+        "z": 0.9
+      },
+      "position": [
+        0,
+        0,
+        -9.9
+      ],
+      "options": {
+        "dir": "S",
+        "width": 2.6,
+        "steps": 3,
+        "rise": 0.12,
+        "run": 0.6
+      }
+    },
+    {
+      "type": "stairs",
+      "grid": {
+        "x": 4.5,
+        "z": 14.1
+      },
+      "position": [
+        0,
+        0,
+        9.9
+      ],
+      "options": {
+        "dir": "N",
+        "width": 2.6,
+        "steps": 3,
+        "rise": 0.12,
+        "run": 0.6
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 1.5,
+        "z": 5.5
+      },
+      "position": [
+        -4.5,
+        0,
+        -3
+      ],
+      "options": {}
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 7.5,
+        "z": 5.5
+      },
+      "position": [
+        4.5,
+        0,
+        -3
+      ],
+      "options": {}
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 1.5,
+        "z": 8
+      },
+      "position": [
+        -4.5,
+        0,
+        0.75
+      ],
+      "options": {}
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 7.5,
+        "z": 8
+      },
+      "position": [
+        4.5,
+        0,
+        0.75
+      ],
+      "options": {}
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 1.5,
+        "z": 10.5
+      },
+      "position": [
+        -4.5,
+        0,
+        4.5
+      ],
+      "options": {}
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 7.5,
+        "z": 10.5
+      },
+      "position": [
+        4.5,
+        0,
+        4.5
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 1.2,
+        "z": 4.7
+      },
+      "position": [
+        -4.95,
+        0,
+        -4.2
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 7.8,
+        "z": 4.7
+      },
+      "position": [
+        4.95,
+        0,
+        -4.2
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 1.2,
+        "z": 11.3
+      },
+      "position": [
+        -4.95,
+        0,
+        5.7
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 7.8,
+        "z": 11.3
+      },
+      "position": [
+        4.95,
+        0,
+        5.7
+      ],
+      "options": {}
+    },
+    {
+      "type": "tapestry",
+      "grid": {
+        "x": 0.13,
+        "z": 7.5
+      },
+      "position": [
+        -6.55,
+        0,
+        0
+      ],
+      "options": {}
+    },
+    {
+      "type": "tapestry",
+      "grid": {
+        "x": 8.87,
+        "z": 7.5
+      },
+      "position": [
+        6.55,
+        0,
+        0
+      ],
+      "options": {
+        "rot": 3.141592653589793
+      }
+    },
+    {
+      "type": "crateStack",
+      "grid": {
+        "x": 2.8,
+        "z": 11.3
+      },
+      "position": [
+        -2.55,
+        0,
+        5.7
+      ],
+      "options": {
+        "n": 2
+      }
+    },
+    {
+      "type": "crate",
+      "grid": {
+        "x": 6.2,
+        "z": 11.3
+      },
+      "position": [
+        2.55,
+        0,
+        5.7
+      ],
+      "options": {
+        "s": 0.8,
+        "rot": 0.4
+      }
+    }
+  ],
+  "files": {
+    "glb": "stair-hall.glb",
+    "obj": "stair-hall.obj",
+    "mtl": "stair-hall.mtl",
+    "json": "stair-hall.json",
+    "plan": "stair-hall-plan.svg"
+  },
+  "unity": {
+    "importFormat": "glTF 2.0 binary (.glb) or Wavefront (.obj)",
+    "recommendedScale": 1,
+    "notes": [
+      "1 Unity unit = 1 metre; one grid square = 1.5 m; floor surface sits at y = 0.",
+      "For GLB use glTFast (com.unity.cloud.gltfast) or UnityGLTF; OBJ+MTL imports natively.",
+      "Lights are listed in this manifest rather than baked into the mesh — place Point lights at the given positions.",
+      "Door entries give the opening centre, clear width and the direction it faces."
+    ]
+  },
+  "mesh": {
+    "triangles": 5088,
+    "glbBytes": 422816
+  }
+}

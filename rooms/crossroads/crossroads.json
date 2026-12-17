@@ -1,0 +1,377 @@
+{
+  "schema": "dungeon-archive.room/1",
+  "slug": "crossroads",
+  "name": "Crossroads Chamber",
+  "category": "Halls",
+  "description": "A four-way junction with gates on every wall, corner columns and a drain grate at the centre. Every corridor in the complex meets here.",
+  "units": {
+    "grid": 1.5,
+    "wallHeight": 3,
+    "floorThickness": 0.3,
+    "wallThickness": 0.32
+  },
+  "grid": {
+    "w": 11,
+    "h": 11,
+    "cell": 1.5
+  },
+  "footprint": {
+    "width": 16.5,
+    "depth": 16.5,
+    "height": 3,
+    "squares": 121,
+    "squareMetres": 272.3
+  },
+  "shape": "rectilinear",
+  "spawn": {
+    "x": 0,
+    "y": 0,
+    "z": 5.55,
+    "facing": 0
+  },
+  "doors": [
+    {
+      "id": "N1",
+      "side": "N",
+      "width": 3,
+      "cells": 2,
+      "position": [
+        -0.75,
+        0,
+        -8.25
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "S2",
+      "side": "S",
+      "width": 3,
+      "cells": 2,
+      "position": [
+        -0.75,
+        0,
+        8.25
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "W3",
+      "side": "W",
+      "width": 3,
+      "cells": 2,
+      "position": [
+        -8.25,
+        0,
+        -0.75
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "E4",
+      "side": "E",
+      "width": 3,
+      "cells": 2,
+      "position": [
+        8.25,
+        0,
+        -0.75
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "id": "L1",
+      "color": "#bcd8ff",
+      "intensity": 24,
+      "distance": 14,
+      "position": [
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "L2",
+      "color": "#ffab5e",
+      "intensity": 14,
+      "distance": 8,
+      "position": [
+        -4.95,
+        2.4,
+        -4.95
+      ]
+    },
+    {
+      "id": "L3",
+      "color": "#ffab5e",
+      "intensity": 14,
+      "distance": 8,
+      "position": [
+        4.95,
+        2.4,
+        -4.95
+      ]
+    },
+    {
+      "id": "L4",
+      "color": "#ffab5e",
+      "intensity": 14,
+      "distance": 8,
+      "position": [
+        -4.95,
+        2.4,
+        4.95
+      ]
+    },
+    {
+      "id": "L5",
+      "color": "#ffab5e",
+      "intensity": 14,
+      "distance": 8,
+      "position": [
+        4.95,
+        2.4,
+        4.95
+      ]
+    }
+  ],
+  "props": [
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 2.5,
+        "z": 2.5
+      },
+      "position": [
+        -4.5,
+        0,
+        -4.5
+      ],
+      "options": {}
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 8.5,
+        "z": 2.5
+      },
+      "position": [
+        4.5,
+        0,
+        -4.5
+      ],
+      "options": {}
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 2.5,
+        "z": 8.5
+      },
+      "position": [
+        -4.5,
+        0,
+        4.5
+      ],
+      "options": {}
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 8.5,
+        "z": 8.5
+      },
+      "position": [
+        4.5,
+        0,
+        4.5
+      ],
+      "options": {}
+    },
+    {
+      "type": "grate",
+      "grid": {
+        "x": 5.5,
+        "z": 5.5
+      },
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "r": 1.05
+      }
+    },
+    {
+      "type": "ring",
+      "grid": {
+        "x": 5.5,
+        "z": 5.5
+      },
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "r": 3.35,
+        "h": 0.012,
+        "thick": 0.16,
+        "mat": "gold"
+      }
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 5.5,
+        "z": 1.1
+      },
+      "position": [
+        0,
+        0,
+        -6.6
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 5.5,
+        "z": 9.9
+      },
+      "position": [
+        0,
+        0,
+        6.6
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 1.1,
+        "z": 5.5
+      },
+      "position": [
+        -6.6,
+        0,
+        0
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 9.9,
+        "z": 5.5
+      },
+      "position": [
+        6.6,
+        0,
+        0
+      ],
+      "options": {}
+    },
+    {
+      "type": "crateStack",
+      "grid": {
+        "x": 1.6,
+        "z": 9.5
+      },
+      "position": [
+        -5.85,
+        0,
+        6
+      ],
+      "options": {
+        "n": 2,
+        "seed": 12
+      }
+    },
+    {
+      "type": "crate",
+      "grid": {
+        "x": 9.4,
+        "z": 1.6
+      },
+      "position": [
+        5.85,
+        0,
+        -5.85
+      ],
+      "options": {
+        "s": 0.8,
+        "rot": 0.3
+      }
+    },
+    {
+      "type": "banner",
+      "grid": {
+        "x": 2,
+        "z": 0.13
+      },
+      "position": [
+        -5.25,
+        0,
+        -8.05
+      ],
+      "options": {
+        "rot": 1.5707963267948966
+      }
+    },
+    {
+      "type": "banner",
+      "grid": {
+        "x": 9,
+        "z": 10.87
+      },
+      "position": [
+        5.25,
+        0,
+        8.05
+      ],
+      "options": {
+        "rot": 1.5707963267948966
+      }
+    }
+  ],
+  "files": {
+    "glb": "crossroads.glb",
+    "obj": "crossroads.obj",
+    "mtl": "crossroads.mtl",
+    "json": "crossroads.json",
+    "plan": "crossroads-plan.svg"
+  },
+  "unity": {
+    "importFormat": "glTF 2.0 binary (.glb) or Wavefront (.obj)",
+    "recommendedScale": 1,
+    "notes": [
+      "1 Unity unit = 1 metre; one grid square = 1.5 m; floor surface sits at y = 0.",
+      "For GLB use glTFast (com.unity.cloud.gltfast) or UnityGLTF; OBJ+MTL imports natively.",
+      "Lights are listed in this manifest rather than baked into the mesh — place Point lights at the given positions.",
+      "Door entries give the opening centre, clear width and the direction it faces."
+    ]
+  },
+  "mesh": {
+    "triangles": 5768,
+    "glbBytes": 479364
+  }
+}

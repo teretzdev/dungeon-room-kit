@@ -1,0 +1,332 @@
+{
+  "schema": "dungeon-archive.room/1",
+  "slug": "star-observatory",
+  "name": "Observatory of the Black Star",
+  "category": "Sanctums",
+  "description": "A wide obsidian rotunda under a field of inlaid stars. Eight columns hold the dome and an altar of pale light waits at the centre.",
+  "units": {
+    "grid": 1.5,
+    "wallHeight": 3,
+    "floorThickness": 0.3,
+    "wallThickness": 0.32
+  },
+  "grid": {
+    "w": 13,
+    "h": 13,
+    "cell": 1.5
+  },
+  "footprint": {
+    "width": 19.5,
+    "depth": 19.5,
+    "height": 3,
+    "squares": 83,
+    "squareMetres": 186.8
+  },
+  "shape": "round",
+  "spawn": {
+    "x": -6.15,
+    "y": 0,
+    "z": 0.15,
+    "facing": 90
+  },
+  "doors": [
+    {
+      "id": "W1",
+      "side": "W",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        -9.75,
+        0,
+        0
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "id": "L1",
+      "color": "#dfe8ff",
+      "intensity": 20,
+      "distance": 16,
+      "position": [
+        0.15,
+        2.9,
+        0.15
+      ]
+    },
+    {
+      "id": "L2",
+      "color": "#7fa6ff",
+      "intensity": 8,
+      "distance": 7,
+      "position": [
+        0.15,
+        1.2,
+        0.15
+      ]
+    },
+    {
+      "id": "L3",
+      "color": "#ffb066",
+      "intensity": 9,
+      "distance": 8,
+      "position": [
+        -5.25,
+        2.3,
+        0.15
+      ]
+    },
+    {
+      "id": "L4",
+      "color": "#8fa8ff",
+      "intensity": 8,
+      "distance": 9,
+      "position": [
+        5.85,
+        2.3,
+        0.15
+      ]
+    }
+  ],
+  "props": [
+    {
+      "type": "dais",
+      "grid": {
+        "x": 6.6,
+        "z": 6.6
+      },
+      "position": [
+        0.15,
+        0,
+        0.15
+      ],
+      "options": {
+        "r": 4.2,
+        "h": 0.18,
+        "mat": "floor.obsidian",
+        "trim": "gold"
+      }
+    },
+    {
+      "type": "stars",
+      "grid": {
+        "x": 6.6,
+        "z": 6.6
+      },
+      "position": [
+        0.15,
+        0,
+        0.15
+      ],
+      "options": {
+        "radius": 3.3,
+        "n": 18,
+        "seed": 9
+      }
+    },
+    {
+      "type": "altar",
+      "grid": {
+        "x": 6.6,
+        "z": 6.6
+      },
+      "position": [
+        0.15,
+        0,
+        0.15
+      ],
+      "options": {
+        "glow": "star"
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 10.249324153419582,
+        "z": 8.111599557842105
+      },
+      "position": [
+        5.62,
+        0,
+        2.42
+      ],
+      "options": {
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 8.111599557842105,
+        "z": 10.249324153419582
+      },
+      "position": [
+        2.42,
+        0,
+        5.62
+      ],
+      "options": {
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 5.088400442157895,
+        "z": 10.249324153419582
+      },
+      "position": [
+        -2.12,
+        0,
+        5.62
+      ],
+      "options": {
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 2.950675846580417,
+        "z": 8.111599557842105
+      },
+      "position": [
+        -5.32,
+        0,
+        2.42
+      ],
+      "options": {
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 2.950675846580416,
+        "z": 5.088400442157897
+      },
+      "position": [
+        -5.32,
+        0,
+        -2.12
+      ],
+      "options": {
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 5.088400442157896,
+        "z": 2.9506758465804164
+      },
+      "position": [
+        -2.12,
+        0,
+        -5.32
+      ],
+      "options": {
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 8.111599557842105,
+        "z": 2.9506758465804173
+      },
+      "position": [
+        2.42,
+        0,
+        -5.32
+      ],
+      "options": {
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 10.249324153419582,
+        "z": 5.088400442157896
+      },
+      "position": [
+        5.62,
+        0,
+        -2.12
+      ],
+      "options": {
+        "mat": "pillar"
+      }
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 2.6,
+        "z": 5.2
+      },
+      "position": [
+        -5.85,
+        0,
+        -1.95
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 2.6,
+        "z": 8
+      },
+      "position": [
+        -5.85,
+        0,
+        2.25
+      ],
+      "options": {}
+    },
+    {
+      "type": "rubble",
+      "grid": {
+        "x": 8.4,
+        "z": 9.6
+      },
+      "position": [
+        2.85,
+        0,
+        4.65
+      ],
+      "options": {
+        "radius": 0.9,
+        "n": 7,
+        "seed": 8
+      }
+    }
+  ],
+  "files": {
+    "glb": "star-observatory.glb",
+    "obj": "star-observatory.obj",
+    "mtl": "star-observatory.mtl",
+    "json": "star-observatory.json",
+    "plan": "star-observatory-plan.svg"
+  },
+  "unity": {
+    "importFormat": "glTF 2.0 binary (.glb) or Wavefront (.obj)",
+    "recommendedScale": 1,
+    "notes": [
+      "1 Unity unit = 1 metre; one grid square = 1.5 m; floor surface sits at y = 0.",
+      "For GLB use glTFast (com.unity.cloud.gltfast) or UnityGLTF; OBJ+MTL imports natively.",
+      "Lights are listed in this manifest rather than baked into the mesh — place Point lights at the given positions.",
+      "Door entries give the opening centre, clear width and the direction it faces."
+    ]
+  },
+  "mesh": {
+    "triangles": 5412,
+    "glbBytes": 438440
+  }
+}

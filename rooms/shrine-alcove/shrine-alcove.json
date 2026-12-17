@@ -1,0 +1,246 @@
+{
+  "schema": "dungeon-archive.room/1",
+  "slug": "shrine-alcove",
+  "name": "Shrine Alcove",
+  "category": "Sanctums",
+  "description": "A small wayside shrine: a lit altar in an arched niche, statues at the threshold and a carpeted aisle between two braziers.",
+  "units": {
+    "grid": 1.5,
+    "wallHeight": 3,
+    "floorThickness": 0.3,
+    "wallThickness": 0.32
+  },
+  "grid": {
+    "w": 7,
+    "h": 8,
+    "cell": 1.5
+  },
+  "footprint": {
+    "width": 10.5,
+    "depth": 12,
+    "height": 3,
+    "squares": 48,
+    "squareMetres": 108
+  },
+  "shape": "rectilinear",
+  "spawn": {
+    "x": 0,
+    "y": 0,
+    "z": 3.9,
+    "facing": 0
+  },
+  "doors": [
+    {
+      "id": "S1",
+      "side": "S",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        0,
+        0,
+        6
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "id": "L1",
+      "color": "#5ff0c0",
+      "intensity": 9,
+      "distance": 8,
+      "position": [
+        0,
+        2,
+        -4.5
+      ]
+    },
+    {
+      "id": "L2",
+      "color": "#ffab5e",
+      "intensity": 10,
+      "distance": 6,
+      "position": [
+        -3.3,
+        1.7,
+        3.3
+      ]
+    },
+    {
+      "id": "L3",
+      "color": "#ffab5e",
+      "intensity": 10,
+      "distance": 6,
+      "position": [
+        3.3,
+        1.7,
+        3.3
+      ]
+    }
+  ],
+  "props": [
+    {
+      "type": "arch",
+      "grid": {
+        "x": 3.5,
+        "z": 2.05
+      },
+      "position": [
+        0,
+        0,
+        -2.93
+      ],
+      "options": {
+        "w": 3,
+        "h": 2.5,
+        "glow": "emerald"
+      }
+    },
+    {
+      "type": "altar",
+      "grid": {
+        "x": 3.5,
+        "z": 0.95
+      },
+      "position": [
+        0,
+        0,
+        -4.58
+      ],
+      "options": {
+        "glow": "emerald"
+      }
+    },
+    {
+      "type": "candle",
+      "grid": {
+        "x": 2.5,
+        "z": 1.5
+      },
+      "position": [
+        -1.5,
+        0,
+        -3.75
+      ],
+      "options": {}
+    },
+    {
+      "type": "candle",
+      "grid": {
+        "x": 4.5,
+        "z": 1.5
+      },
+      "position": [
+        1.5,
+        0,
+        -3.75
+      ],
+      "options": {}
+    },
+    {
+      "type": "statue",
+      "grid": {
+        "x": 1.1,
+        "z": 3.3
+      },
+      "position": [
+        -3.6,
+        0,
+        -1.05
+      ],
+      "options": {}
+    },
+    {
+      "type": "statue",
+      "grid": {
+        "x": 5.9,
+        "z": 3.3
+      },
+      "position": [
+        3.6,
+        0,
+        -1.05
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 1.2,
+        "z": 6.3
+      },
+      "position": [
+        -3.45,
+        0,
+        3.45
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 5.8,
+        "z": 6.3
+      },
+      "position": [
+        3.45,
+        0,
+        3.45
+      ],
+      "options": {}
+    },
+    {
+      "type": "banner",
+      "grid": {
+        "x": 0.13,
+        "z": 4.4
+      },
+      "position": [
+        -5.05,
+        0,
+        0.6
+      ],
+      "options": {}
+    },
+    {
+      "type": "banner",
+      "grid": {
+        "x": 6.87,
+        "z": 4.4
+      },
+      "position": [
+        5.05,
+        0,
+        0.6
+      ],
+      "options": {
+        "rot": 3.141592653589793
+      }
+    }
+  ],
+  "files": {
+    "glb": "shrine-alcove.glb",
+    "obj": "shrine-alcove.obj",
+    "mtl": "shrine-alcove.mtl",
+    "json": "shrine-alcove.json",
+    "plan": "shrine-alcove-plan.svg"
+  },
+  "unity": {
+    "importFormat": "glTF 2.0 binary (.glb) or Wavefront (.obj)",
+    "recommendedScale": 1,
+    "notes": [
+      "1 Unity unit = 1 metre; one grid square = 1.5 m; floor surface sits at y = 0.",
+      "For GLB use glTFast (com.unity.cloud.gltfast) or UnityGLTF; OBJ+MTL imports natively.",
+      "Lights are listed in this manifest rather than baked into the mesh — place Point lights at the given positions.",
+      "Door entries give the opening centre, clear width and the direction it faces."
+    ]
+  },
+  "mesh": {
+    "triangles": 2716,
+    "glbBytes": 231832
+  }
+}

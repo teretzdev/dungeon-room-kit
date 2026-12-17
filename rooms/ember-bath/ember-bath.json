@@ -1,0 +1,361 @@
+{
+  "schema": "dungeon-archive.room/1",
+  "slug": "ember-bath",
+  "name": "The Ember Bath",
+  "category": "Halls",
+  "description": "A great tiled bath hall: glowing blue channels run through the floor, and a red carpet passes ranks of braziers along the east wall.",
+  "units": {
+    "grid": 1.5,
+    "wallHeight": 3,
+    "floorThickness": 0.3,
+    "wallThickness": 0.32
+  },
+  "grid": {
+    "w": 14,
+    "h": 12,
+    "cell": 1.5
+  },
+  "footprint": {
+    "width": 21,
+    "depth": 18,
+    "height": 3,
+    "squares": 168,
+    "squareMetres": 378
+  },
+  "shape": "rectilinear",
+  "spawn": {
+    "x": 8.25,
+    "y": 0,
+    "z": 6.75,
+    "facing": 0
+  },
+  "doors": [
+    {
+      "id": "N1",
+      "side": "N",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        8.25,
+        0,
+        -9
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "W2",
+      "side": "W",
+      "width": 3,
+      "cells": 2,
+      "position": [
+        -10.5,
+        0,
+        0
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "id": "L1",
+      "color": "#3fd8ff",
+      "intensity": 7,
+      "distance": 10,
+      "position": [
+        -4.5,
+        1.6,
+        0
+      ]
+    },
+    {
+      "id": "L2",
+      "color": "#3fd8ff",
+      "intensity": 6,
+      "distance": 10,
+      "position": [
+        0,
+        1.6,
+        -3.75
+      ]
+    },
+    {
+      "id": "L3",
+      "color": "#3fd8ff",
+      "intensity": 5,
+      "distance": 9,
+      "position": [
+        1.5,
+        1.6,
+        4.5
+      ]
+    },
+    {
+      "id": "L4",
+      "color": "#ff9a4a",
+      "intensity": 12,
+      "distance": 7,
+      "position": [
+        5.85,
+        1.7,
+        -4.5
+      ]
+    },
+    {
+      "id": "L5",
+      "color": "#ff9a4a",
+      "intensity": 12,
+      "distance": 7,
+      "position": [
+        5.85,
+        1.7,
+        2.4
+      ]
+    },
+    {
+      "id": "L6",
+      "color": "#ffb066",
+      "intensity": 12,
+      "distance": 8,
+      "position": [
+        8.25,
+        2.4,
+        6.75
+      ]
+    }
+  ],
+  "props": [
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 6,
+        "z": 5.5
+      },
+      "position": [
+        -1.5,
+        0,
+        -0.75
+      ],
+      "options": {}
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 8,
+        "z": 5.5
+      },
+      "position": [
+        1.5,
+        0,
+        -0.75
+      ],
+      "options": {}
+    },
+    {
+      "type": "bench",
+      "grid": {
+        "x": 7,
+        "z": 4.4
+      },
+      "position": [
+        0,
+        0,
+        -2.4
+      ],
+      "options": {
+        "w": 2.4
+      }
+    },
+    {
+      "type": "bench",
+      "grid": {
+        "x": 7,
+        "z": 7.6
+      },
+      "position": [
+        0,
+        0,
+        2.4
+      ],
+      "options": {
+        "w": 2.4
+      }
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 10.9,
+        "z": 1.6
+      },
+      "position": [
+        5.85,
+        0,
+        -6.6
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 10.9,
+        "z": 3.6
+      },
+      "position": [
+        5.85,
+        0,
+        -3.6
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 10.9,
+        "z": 5.6
+      },
+      "position": [
+        5.85,
+        0,
+        -0.6
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 10.9,
+        "z": 7.6
+      },
+      "position": [
+        5.85,
+        0,
+        2.4
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 10.9,
+        "z": 9.6
+      },
+      "position": [
+        5.85,
+        0,
+        5.4
+      ],
+      "options": {}
+    },
+    {
+      "type": "crate",
+      "grid": {
+        "x": 1.1,
+        "z": 4.4
+      },
+      "position": [
+        -8.85,
+        0,
+        -2.4
+      ],
+      "options": {
+        "s": 0.8
+      }
+    },
+    {
+      "type": "crate",
+      "grid": {
+        "x": 1.1,
+        "z": 7.1
+      },
+      "position": [
+        -8.85,
+        0,
+        1.65
+      ],
+      "options": {
+        "s": 0.75,
+        "rot": 0.5
+      }
+    },
+    {
+      "type": "candle",
+      "grid": {
+        "x": 6,
+        "z": 4
+      },
+      "position": [
+        -1.5,
+        0,
+        -3
+      ],
+      "options": {}
+    },
+    {
+      "type": "candle",
+      "grid": {
+        "x": 8,
+        "z": 7.9
+      },
+      "position": [
+        1.5,
+        0,
+        2.85
+      ],
+      "options": {}
+    },
+    {
+      "type": "candle",
+      "grid": {
+        "x": 3,
+        "z": 10.6
+      },
+      "position": [
+        -6,
+        0,
+        6.9
+      ],
+      "options": {}
+    },
+    {
+      "type": "candle",
+      "grid": {
+        "x": 10.4,
+        "z": 10.4
+      },
+      "position": [
+        5.1,
+        0,
+        6.6
+      ],
+      "options": {}
+    }
+  ],
+  "files": {
+    "glb": "ember-bath.glb",
+    "obj": "ember-bath.obj",
+    "mtl": "ember-bath.mtl",
+    "json": "ember-bath.json",
+    "plan": "ember-bath-plan.svg"
+  },
+  "unity": {
+    "importFormat": "glTF 2.0 binary (.glb) or Wavefront (.obj)",
+    "recommendedScale": 1,
+    "notes": [
+      "1 Unity unit = 1 metre; one grid square = 1.5 m; floor surface sits at y = 0.",
+      "For GLB use glTFast (com.unity.cloud.gltfast) or UnityGLTF; OBJ+MTL imports natively.",
+      "Lights are listed in this manifest rather than baked into the mesh — place Point lights at the given positions.",
+      "Door entries give the opening centre, clear width and the direction it faces."
+    ]
+  },
+  "mesh": {
+    "triangles": 6794,
+    "glbBytes": 565792
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "schema": "dungeon-archive.room/1",
+  "slug": "crimson-descent",
+  "name": "Crimson Descent",
+  "category": "Sanctums",
+  "description": "A crimson-carpeted approach to a round altar dais, flanked by statues and lit by a double row of braziers.",
+  "units": {
+    "grid": 1.5,
+    "wallHeight": 3,
+    "floorThickness": 0.3,
+    "wallThickness": 0.32
+  },
+  "grid": {
+    "w": 9,
+    "h": 12,
+    "cell": 1.5
+  },
+  "footprint": {
+    "width": 13.5,
+    "depth": 18,
+    "height": 3,
+    "squares": 83,
+    "squareMetres": 186.8
+  },
+  "shape": "rectilinear",
+  "spawn": {
+    "x": 0,
+    "y": 0,
+    "z": 6.9,
+    "facing": 0
+  },
+  "doors": [
+    {
+      "id": "N1",
+      "side": "N",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        0,
+        0,
+        -9
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "S2",
+      "side": "S",
+      "width": 3,
+      "cells": 2,
+      "position": [
+        -0.75,
+        0,
+        9
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "id": "L1",
+      "color": "#ff7a4a",
+      "intensity": 20,
+      "distance": 12,
+      "position": [
+        0,
+        2,
+        -6
+      ]
+    },
+    {
+      "id": "L2",
+      "color": "#ff9a4a",
+      "intensity": 12,
+      "distance": 7,
+      "position": [
+        -4.65,
+        1.7,
+        -7.5
+      ]
+    },
+    {
+      "id": "L3",
+      "color": "#ff9a4a",
+      "intensity": 12,
+      "distance": 7,
+      "position": [
+        4.65,
+        1.7,
+        -7.5
+      ]
+    },
+    {
+      "id": "L4",
+      "color": "#ff9a4a",
+      "intensity": 11,
+      "distance": 7,
+      "position": [
+        -2.85,
+        1.7,
+        -0.6
+      ]
+    },
+    {
+      "id": "L5",
+      "color": "#ff9a4a",
+      "intensity": 11,
+      "distance": 7,
+      "position": [
+        2.85,
+        1.7,
+        -0.6
+      ]
+    },
+    {
+      "id": "L6",
+      "color": "#ffb066",
+      "intensity": 12,
+      "distance": 8,
+      "position": [
+        0,
+        2.2,
+        6.3
+      ]
+    }
+  ],
+  "props": [
+    {
+      "type": "dais",
+      "grid": {
+        "x": 4.5,
+        "z": 2.7
+      },
+      "position": [
+        0,
+        0,
+        -4.95
+      ],
+      "options": {
+        "r": 2,
+        "h": 0.24,
+        "mat": "floor.stone.c",
+        "trim": "gold",
+        "segments": 44
+      }
+    },
+    {
+      "type": "altar",
+      "grid": {
+        "x": 4.5,
+        "z": 2.7
+      },
+      "position": [
+        0,
+        0,
+        -4.95
+      ],
+      "options": {
+        "glow": "ember"
+      }
+    },
+    {
+      "type": "statue",
+      "grid": {
+        "x": 1.7,
+        "z": 1.4
+      },
+      "position": [
+        -4.2,
+        0,
+        -6.9
+      ],
+      "options": {}
+    },
+    {
+      "type": "statue",
+      "grid": {
+        "x": 7.3,
+        "z": 1.4
+      },
+      "position": [
+        4.2,
+        0,
+        -6.9
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 1.3,
+        "z": 0.9
+      },
+      "position": [
+        -4.8,
+        0,
+        -7.65
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 7.7,
+        "z": 0.9
+      },
+      "position": [
+        4.8,
+        0,
+        -7.65
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 2.5,
+        "z": 5.4
+      },
+      "position": [
+        -3,
+        0,
+        -0.9
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 6.5,
+        "z": 5.4
+      },
+      "position": [
+        3,
+        0,
+        -0.9
+      ],
+      "options": {}
+    },
+    {
+      "type": "candle",
+      "grid": {
+        "x": 3.4,
+        "z": 9.8
+      },
+      "position": [
+        -1.65,
+        0,
+        5.7
+      ],
+      "options": {}
+    },
+    {
+      "type": "candle",
+      "grid": {
+        "x": 5.6,
+        "z": 9.8
+      },
+      "position": [
+        1.65,
+        0,
+        5.7
+      ],
+      "options": {}
+    },
+    {
+      "type": "candle",
+      "grid": {
+        "x": 2.6,
+        "z": 11
+      },
+      "position": [
+        -2.85,
+        0,
+        7.5
+      ],
+      "options": {}
+    },
+    {
+      "type": "candle",
+      "grid": {
+        "x": 6.4,
+        "z": 11
+      },
+      "position": [
+        2.85,
+        0,
+        7.5
+      ],
+      "options": {}
+    },
+    {
+      "type": "banner",
+      "grid": {
+        "x": 2.6,
+        "z": 0.13
+      },
+      "position": [
+        -2.85,
+        0,
+        -8.8
+      ],
+      "options": {
+        "rot": 1.5707963267948966
+      }
+    }
+  ],
+  "files": {
+    "glb": "crimson-descent.glb",
+    "obj": "crimson-descent.obj",
+    "mtl": "crimson-descent.mtl",
+    "json": "crimson-descent.json",
+    "plan": "crimson-descent-plan.svg"
+  },
+  "unity": {
+    "importFormat": "glTF 2.0 binary (.glb) or Wavefront (.obj)",
+    "recommendedScale": 1,
+    "notes": [
+      "1 Unity unit = 1 metre; one grid square = 1.5 m; floor surface sits at y = 0.",
+      "For GLB use glTFast (com.unity.cloud.gltfast) or UnityGLTF; OBJ+MTL imports natively.",
+      "Lights are listed in this manifest rather than baked into the mesh — place Point lights at the given positions.",
+      "Door entries give the opening centre, clear width and the direction it faces."
+    ]
+  },
+  "mesh": {
+    "triangles": 4996,
+    "glbBytes": 413548
+  }
+}

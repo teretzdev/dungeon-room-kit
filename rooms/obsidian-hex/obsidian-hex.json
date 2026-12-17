@@ -1,0 +1,306 @@
+{
+  "schema": "dungeon-archive.room/1",
+  "slug": "obsidian-hex",
+  "name": "Obsidian Hex",
+  "category": "Chambers",
+  "description": "A hexagonal vault floored in black stone, stacked with crates and lit by cold braziers. A low plinth waits in the middle.",
+  "units": {
+    "grid": 1.5,
+    "wallHeight": 3,
+    "floorThickness": 0.3,
+    "wallThickness": 0.32
+  },
+  "grid": {
+    "w": 9,
+    "h": 11,
+    "cell": 1.5
+  },
+  "footprint": {
+    "width": 13.5,
+    "depth": 16.5,
+    "height": 3,
+    "squares": 75,
+    "squareMetres": 168.8
+  },
+  "shape": "rectilinear",
+  "spawn": {
+    "x": 0,
+    "y": 0,
+    "z": 5.55,
+    "facing": 0
+  },
+  "doors": [
+    {
+      "id": "N1",
+      "side": "N",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        0,
+        0,
+        -8.25
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "S2",
+      "side": "S",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        0,
+        0,
+        8.25
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "id": "L1",
+      "color": "#9fb6ff",
+      "intensity": 20,
+      "distance": 11,
+      "position": [
+        0,
+        2.6,
+        0
+      ]
+    },
+    {
+      "id": "L2",
+      "color": "#ff9a4a",
+      "intensity": 12,
+      "distance": 7,
+      "position": [
+        -3,
+        1.6,
+        4.05
+      ]
+    },
+    {
+      "id": "L3",
+      "color": "#ff9a4a",
+      "intensity": 12,
+      "distance": 7,
+      "position": [
+        3,
+        1.6,
+        -4.05
+      ]
+    }
+  ],
+  "props": [
+    {
+      "type": "dais",
+      "grid": {
+        "x": 4.5,
+        "z": 5.5
+      },
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "r": 1.5,
+        "h": 0.22,
+        "mat": "floor.obsidian",
+        "trim": "gold"
+      }
+    },
+    {
+      "type": "crate",
+      "grid": {
+        "x": 4.5,
+        "z": 5.5
+      },
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "s": 0.9,
+        "rot": 0.2,
+        "y": 0.22
+      }
+    },
+    {
+      "type": "crate",
+      "grid": {
+        "x": 3.6,
+        "z": 5.9
+      },
+      "position": [
+        -1.35,
+        0,
+        0.6
+      ],
+      "options": {
+        "s": 0.62,
+        "rot": 0.8,
+        "y": 0.22
+      }
+    },
+    {
+      "type": "crateStack",
+      "grid": {
+        "x": 1.6,
+        "z": 4.2
+      },
+      "position": [
+        -4.35,
+        0,
+        -1.95
+      ],
+      "options": {
+        "n": 3,
+        "seed": 2
+      }
+    },
+    {
+      "type": "crateStack",
+      "grid": {
+        "x": 7.3,
+        "z": 4.4
+      },
+      "position": [
+        4.2,
+        0,
+        -1.65
+      ],
+      "options": {
+        "n": 3,
+        "seed": 5
+      }
+    },
+    {
+      "type": "crateStack",
+      "grid": {
+        "x": 2,
+        "z": 6.7
+      },
+      "position": [
+        -3.75,
+        0,
+        1.8
+      ],
+      "options": {
+        "n": 2,
+        "seed": 7
+      }
+    },
+    {
+      "type": "barrel",
+      "grid": {
+        "x": 7.2,
+        "z": 6.6
+      },
+      "position": [
+        4.05,
+        0,
+        1.65
+      ],
+      "options": {}
+    },
+    {
+      "type": "barrel",
+      "grid": {
+        "x": 6.6,
+        "z": 7.1
+      },
+      "position": [
+        3.15,
+        0,
+        2.4
+      ],
+      "options": {}
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 4.5,
+        "z": 2.4
+      },
+      "position": [
+        0,
+        0,
+        -4.65
+      ],
+      "options": {
+        "h": 3
+      }
+    },
+    {
+      "type": "pillar",
+      "grid": {
+        "x": 4.5,
+        "z": 8.6
+      },
+      "position": [
+        0,
+        0,
+        4.65
+      ],
+      "options": {
+        "h": 3
+      }
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 2.5,
+        "z": 8.2
+      },
+      "position": [
+        -3,
+        0,
+        4.05
+      ],
+      "options": {}
+    },
+    {
+      "type": "brazier",
+      "grid": {
+        "x": 6.5,
+        "z": 2.8
+      },
+      "position": [
+        3,
+        0,
+        -4.05
+      ],
+      "options": {}
+    }
+  ],
+  "files": {
+    "glb": "obsidian-hex.glb",
+    "obj": "obsidian-hex.obj",
+    "mtl": "obsidian-hex.mtl",
+    "json": "obsidian-hex.json",
+    "plan": "obsidian-hex-plan.svg"
+  },
+  "unity": {
+    "importFormat": "glTF 2.0 binary (.glb) or Wavefront (.obj)",
+    "recommendedScale": 1,
+    "notes": [
+      "1 Unity unit = 1 metre; one grid square = 1.5 m; floor surface sits at y = 0.",
+      "For GLB use glTFast (com.unity.cloud.gltfast) or UnityGLTF; OBJ+MTL imports natively.",
+      "Lights are listed in this manifest rather than baked into the mesh — place Point lights at the given positions.",
+      "Door entries give the opening centre, clear width and the direction it faces."
+    ]
+  },
+  "mesh": {
+    "triangles": 5312,
+    "glbBytes": 439688
+  }
+}

@@ -1,0 +1,347 @@
+{
+  "schema": "dungeon-archive.room/1",
+  "slug": "barracks",
+  "name": "Barracks & Mess",
+  "category": "Utility",
+  "description": "A plank-floored bunk room with four beds, two trestle tables and hanging lanterns. The garrison eats and sleeps here.",
+  "units": {
+    "grid": 1.5,
+    "wallHeight": 3,
+    "floorThickness": 0.3,
+    "wallThickness": 0.32
+  },
+  "grid": {
+    "w": 10,
+    "h": 9,
+    "cell": 1.5
+  },
+  "footprint": {
+    "width": 15,
+    "depth": 13.5,
+    "height": 3,
+    "squares": 90,
+    "squareMetres": 202.5
+  },
+  "shape": "rectilinear",
+  "spawn": {
+    "x": -0.6,
+    "y": 0,
+    "z": 5.55,
+    "facing": 0
+  },
+  "doors": [
+    {
+      "id": "N1",
+      "side": "N",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        -0.75,
+        0,
+        -6.75
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "E2",
+      "side": "E",
+      "width": 1.5,
+      "cells": 1,
+      "position": [
+        7.5,
+        0,
+        0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "id": "L1",
+      "color": "#ffc27a",
+      "intensity": 14,
+      "distance": 9,
+      "position": [
+        -0.6,
+        2.5,
+        -3.15
+      ]
+    },
+    {
+      "id": "L2",
+      "color": "#ffc27a",
+      "intensity": 14,
+      "distance": 9,
+      "position": [
+        -0.6,
+        2.5,
+        2.85
+      ]
+    },
+    {
+      "id": "L3",
+      "color": "#ffa257",
+      "intensity": 8,
+      "distance": 6,
+      "position": [
+        -5.7,
+        1.8,
+        0.15
+      ]
+    }
+  ],
+  "props": [
+    {
+      "type": "bed",
+      "grid": {
+        "x": 1,
+        "z": 1.9
+      },
+      "position": [
+        -6,
+        0,
+        -3.9
+      ],
+      "options": {}
+    },
+    {
+      "type": "bed",
+      "grid": {
+        "x": 1,
+        "z": 4.6
+      },
+      "position": [
+        -6,
+        0,
+        0.15
+      ],
+      "options": {}
+    },
+    {
+      "type": "bed",
+      "grid": {
+        "x": 8.9,
+        "z": 1.9
+      },
+      "position": [
+        5.85,
+        0,
+        -3.9
+      ],
+      "options": {}
+    },
+    {
+      "type": "bed",
+      "grid": {
+        "x": 8.9,
+        "z": 4.6
+      },
+      "position": [
+        5.85,
+        0,
+        0.15
+      ],
+      "options": {}
+    },
+    {
+      "type": "table",
+      "grid": {
+        "x": 4.6,
+        "z": 2.4
+      },
+      "position": [
+        -0.6,
+        0,
+        -3.15
+      ],
+      "options": {
+        "w": 2.6,
+        "d": 1.2,
+        "candle": true
+      }
+    },
+    {
+      "type": "table",
+      "grid": {
+        "x": 4.6,
+        "z": 6.4
+      },
+      "position": [
+        -0.6,
+        0,
+        2.85
+      ],
+      "options": {
+        "w": 2.6,
+        "d": 1.2,
+        "candle": true
+      }
+    },
+    {
+      "type": "bench",
+      "grid": {
+        "x": 4.6,
+        "z": 1.4
+      },
+      "position": [
+        -0.6,
+        0,
+        -4.65
+      ],
+      "options": {}
+    },
+    {
+      "type": "bench",
+      "grid": {
+        "x": 4.6,
+        "z": 3.5
+      },
+      "position": [
+        -0.6,
+        0,
+        -1.5
+      ],
+      "options": {}
+    },
+    {
+      "type": "bench",
+      "grid": {
+        "x": 4.6,
+        "z": 5.4
+      },
+      "position": [
+        -0.6,
+        0,
+        1.35
+      ],
+      "options": {}
+    },
+    {
+      "type": "bench",
+      "grid": {
+        "x": 4.6,
+        "z": 7.5
+      },
+      "position": [
+        -0.6,
+        0,
+        4.5
+      ],
+      "options": {}
+    },
+    {
+      "type": "stool",
+      "grid": {
+        "x": 2.6,
+        "z": 7.6
+      },
+      "position": [
+        -3.6,
+        0,
+        4.65
+      ],
+      "options": {}
+    },
+    {
+      "type": "stool",
+      "grid": {
+        "x": 6.6,
+        "z": 7.6
+      },
+      "position": [
+        2.4,
+        0,
+        4.65
+      ],
+      "options": {}
+    },
+    {
+      "type": "crateStack",
+      "grid": {
+        "x": 8.6,
+        "z": 7.6
+      },
+      "position": [
+        5.4,
+        0,
+        4.65
+      ],
+      "options": {
+        "n": 2,
+        "seed": 14
+      }
+    },
+    {
+      "type": "barrel",
+      "grid": {
+        "x": 1.2,
+        "z": 7.6
+      },
+      "position": [
+        -5.7,
+        0,
+        4.65
+      ],
+      "options": {}
+    },
+    {
+      "type": "lantern",
+      "grid": {
+        "x": 4.6,
+        "z": 2.4
+      },
+      "position": [
+        -0.6,
+        0,
+        -3.15
+      ],
+      "options": {
+        "y": 2.6
+      }
+    },
+    {
+      "type": "lantern",
+      "grid": {
+        "x": 4.6,
+        "z": 6.4
+      },
+      "position": [
+        -0.6,
+        0,
+        2.85
+      ],
+      "options": {
+        "y": 2.6
+      }
+    }
+  ],
+  "files": {
+    "glb": "barracks.glb",
+    "obj": "barracks.obj",
+    "mtl": "barracks.mtl",
+    "json": "barracks.json",
+    "plan": "barracks-plan.svg"
+  },
+  "unity": {
+    "importFormat": "glTF 2.0 binary (.glb) or Wavefront (.obj)",
+    "recommendedScale": 1,
+    "notes": [
+      "1 Unity unit = 1 metre; one grid square = 1.5 m; floor surface sits at y = 0.",
+      "For GLB use glTFast (com.unity.cloud.gltfast) or UnityGLTF; OBJ+MTL imports natively.",
+      "Lights are listed in this manifest rather than baked into the mesh — place Point lights at the given positions.",
+      "Door entries give the opening centre, clear width and the direction it faces."
+    ]
+  },
+  "mesh": {
+    "triangles": 3628,
+    "glbBytes": 309168
+  }
+}
