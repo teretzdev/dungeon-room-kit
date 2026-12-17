@@ -156,6 +156,8 @@ falls outside the grid.
 npm run verify       # rebuild + integrity checks (exit code 1 on any failure)
 npm run shots        # re-render shots/rooms/*.png + shots/contact-sheet.png
 npm run unity:pack   # rebuild unity/DungeonArchiveImporter.unitypackage from the .cs source
+npm run release      # verify + build dungeon-room-kit-v<version>.zip + SHA256SUMS.txt
+                     # (add -- --publish to upload both to the GitHub release)
 ```
 
 `npm run verify` rebuilds the kit and checks:

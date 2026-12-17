@@ -10,7 +10,8 @@
     "dev": "vite",
     "preview": "vite preview",
     "shots": "node tools/shots.mjs && python tools/contact_sheet.py",
-    "unity:pack": "node tools/unity-package.mjs"
+    "unity:pack": "node tools/unity-package.mjs",
+    "release": "node tools/release.mjs"
   },
   "dependencies": {
     "three": "^0.180.0"
