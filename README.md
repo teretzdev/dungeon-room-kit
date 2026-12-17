@@ -94,9 +94,11 @@ every open doorway. `npm run verify` re-checks that each link still lines up.
 The importer builds one prefab per room in `Assets/Dungeon Archive/Prefabs` with mesh
 colliders, the manifest's point lights (`Light_L1…`), a `Spawn` marker and one trigger
 box per doorway (`Door_<id>`). For `.glb` files install
-[glTFast](https://docs.unity3d.com/Packages/com.unity.cloud.gltfast@latest) first; without
-it the importer falls back to the `.obj`, which needs no package. See
-[`unity/README.md`](unity/README.md) for the full table.
+[glTFast](https://docs.unity3d.com/Packages/com.unity.cloud.gltfast@latest) (version 4.0 or
+newer) first; without it the importer falls back to the `.obj`, which needs no package.
+Unity mirrors imported models in X, and the importer mirrors the manifest points the same
+way, so the lights, door triggers and `Spawn` marker line up with the mesh. See
+[`unity/README.md`](unity/README.md) for the full table and batch-mode use.
 
 **Manual path.**
 
