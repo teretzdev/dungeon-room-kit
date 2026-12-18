@@ -24,6 +24,11 @@
 
         <nav id="room-list" aria-label="Rooms"></nav>
 
+        <div class="kit-links">
+          <a class="kit-link" href="https://github.com/teretzdev/dungeon-room-kit/releases/latest" target="_blank" rel="noopener">Download kit<span>.zip · release</span></a>
+          <a class="kit-link" href="https://github.com/teretzdev/dungeon-room-kit/raw/main/unity/DungeonArchiveImporter.unitypackage">Unity package<span>.unitypackage</span></a>
+        </div>
+
         <div class="sidebar-foot">
           <span class="foot-dot"></span>
           <span>glTF 2.0 · OBJ · Unity-ready</span>
@@ -87,24 +92,34 @@
           <ul class="door-list" id="door-list"></ul>
         </section>
 
-        <section>
+        <section id="spawn-section">
           <h3>Spawn point</h3>
           <p class="mono" id="spawn-info">—</p>
         </section>
 
+        <section id="layout-rooms" hidden>
+          <h3>Rooms in this layout</h3>
+          <ul class="door-list" id="layout-room-list"></ul>
+        </section>
+
         <section>
           <h3>Import</h3>
-          <div class="downloads">
+          <div class="downloads" id="room-downloads">
             <a class="dl" id="dl-glb" download>glTF<span>.glb</span></a>
             <a class="dl" id="dl-obj" download>Wavefront<span>.obj</span></a>
             <a class="dl" id="dl-json" download>Manifest<span>.json</span></a>
             <a class="dl" id="dl-plan" download>Plan<span>.svg</span></a>
           </div>
+          <div class="downloads" id="layout-downloads" hidden>
+            <a class="dl" id="dl-layout-json" download>Layout<span>.json</span></a>
+            <a class="dl" id="dl-layout-svg" download>Layout plan<span>.svg</span></a>
+          </div>
         </section>
 
         <section class="unity-note">
           <h3>Unity import</h3>
-          <p>1 unit = 1 m · floor at y = 0 · one grid square = 1.5 m. Add glTFast or UnityGLTF for the .glb, or drop the .obj straight in.</p>
+          <p>1 unit = 1 m · floor at y = 0 · one grid square = 1.5 m. Add glTFast or UnityGLTF for the .glb, or drop the .obj straight in. The Unity importer (Tools &gt; Dungeon Archive) builds prefabs with lights, spawn, door triggers and nav links, and a scene with this layout.</p>
+          <p class="inline-links"><a href="https://github.com/teretzdev/dungeon-room-kit/releases/latest" target="_blank" rel="noopener">Download the kit</a> · <a href="https://github.com/teretzdev/dungeon-room-kit/raw/main/unity/DungeonArchiveImporter.unitypackage">Unity importer</a></p>
         </section>
       </aside>
     </div>

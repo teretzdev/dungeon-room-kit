@@ -292,8 +292,10 @@
     "notes": [
       "1 Unity unit = 1 metre; one grid square = 1.5 m; floor surface sits at y = 0.",
       "For GLB use glTFast (com.unity.cloud.gltfast) or UnityGLTF; OBJ+MTL imports natively.",
-      "Lights are listed in this manifest rather than baked into the mesh — place Point lights at the given positions.",
-      "Door entries give the opening centre, clear width and the direction it faces."
+      "Light intensities are tuned for the three.js preview: multiply by 0.3 for Unity Built-in or URP (unitless), or use x3.6 candela (x45 lumen) for physical light units and HDRP.",
+      "Lights are listed in this manifest rather than baked into the mesh — the Unity importer adds them, or place Point lights at the given positions yourself.",
+      "Door entries give the opening centre, clear width and the facing normal — useful for triggers, NavMesh links or doorway prefabs.",
+      "Importers that mirror X (Unity OBJ, glTFast 4+, UnityGLTF) need the points, normals and sample-layout offsets mirrored in X: (x, z) becomes (-x, z)."
     ]
   },
   "mesh": {

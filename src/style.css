@@ -179,6 +179,31 @@ html, body {
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--swatch, var(--accent)) 16%, transparent);
 }
 
+.kit-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 10px 14px 6px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.kit-link {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 7px 9px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--panel-2);
+  color: var(--text);
+  text-decoration: none;
+  font: 500 11px/1.1 var(--ui);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.kit-link span { font: 500 8px/1 var(--mono); letter-spacing: 0.05em; color: var(--muted-2); }
+.kit-link:hover { border-color: rgba(224, 164, 88, 0.45); background: #141b25; }
+
 .sidebar-foot {
   display: flex;
   align-items: center;
@@ -332,8 +357,10 @@ html, body {
 /* plan overlay */
 #plan-panel {
   position: absolute;
-  inset: 118px 0 40px;
+  inset: var(--plan-top, 118px) 0 40px;
   display: none;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
   place-items: center;
   padding: 16px 22px;
   z-index: 1;
@@ -489,11 +516,12 @@ html, body {
 
 .door-list li:last-child { border-bottom: 0; }
 .door-list .side { color: var(--accent); }
-.door-list .w { color: var(--text); }
+.door-list .w { color: var(--text); flex: none; white-space: nowrap; }
 
 .mono { margin: 0; font: 500 11px/1.5 var(--mono); color: var(--muted); }
 
 .downloads { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+.downloads[hidden] { display: none; }
 
 .dl {
   display: flex;
@@ -519,6 +547,10 @@ html, body {
   color: var(--muted);
 }
 
+.unity-note .inline-links { margin-top: 7px; }
+.inline-links a { color: var(--accent); text-decoration: none; }
+.inline-links a:hover { text-decoration: underline; }
+
 /* --------------------------------------------------------------- responsive */
 @media (max-width: 1180px) {
   #app { grid-template-columns: 246px minmax(0, 1fr); }
@@ -536,10 +568,11 @@ html, body {
   .room-item { width: auto; grid-template-columns: auto auto; white-space: nowrap; padding: 8px 10px; }
   .room-item .swatch { display: none; }
   .sidebar-foot { display: none; }
+  .kit-links { display: none; }
   .topbar { flex-direction: column; gap: 10px; padding: 14px 14px 26px; }
   #room-name { font-size: 20px; }
   .blurb { display: none; }
   .topbar-right { flex-direction: row; align-items: center; }
-  #plan-panel { inset: 150px 0 30px; }
+  #plan-panel { inset: var(--plan-top, 150px) 0 30px; }
   .viewport-hint { font-size: 9px; }
 }

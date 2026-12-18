@@ -19,6 +19,7 @@ const state = {
   index: null,
   active: null,
   manifest: null,
+  isLayout: false,
   model: null,
   roomLights: [],
   gizmos: null,
@@ -118,6 +119,25 @@ function disposeObject(root) {
 function renderList(index) {
   const nav = document.getElementById('room-list');
   nav.innerHTML = '';
+
+  // Sample layout entry sits above the room groups.
+  const layoutGroup = document.createElement('div');
+  layoutGroup.className = 'group';
+  const layoutLabel = document.createElement('p');
+  layoutLabel.className = 'group-label';
+  layoutLabel.textContent = 'Sample layout';
+  layoutGroup.appendChild(layoutLabel);
+  const layoutBtn = document.createElement('button');
+  layoutBtn.className = 'room-item';
+  layoutBtn.dataset.slug = '__layout';
+  layoutBtn.dataset.search =
+    'sample layout three rooms joined crossroads ember bath crimson descent doorways';
+  layoutBtn.style.setProperty('--swatch', '#6fe3a0');
+  layoutBtn.innerHTML = `<span class="idx">JOIN</span><span class="rname">Three joined rooms</span><span class="swatch"></span>`;
+  layoutBtn.addEventListener('click', () => selectLayout());
+  layoutGroup.appendChild(layoutBtn);
+  nav.appendChild(layoutGroup);
+
   const categories = [...new Set(index.rooms.map((r) => r.category))];
 
   categories.forEach((category) => {
@@ -152,6 +172,14 @@ function markActive(slug) {
   });
 }
 
+// Keep the plan panel below the title block, which is taller when the title wraps.
+function syncPlanTop() {
+  const rect = stage.getBoundingClientRect();
+  const topbar = document.querySelector('.topbar');
+  const bottom = Math.max(...[...topbar.children].map((el) => el.getBoundingClientRect().bottom));
+  stage.style.setProperty('--plan-top', `${Math.max(60, Math.round(bottom - rect.top + 14))}px`);
+}
+
 function updateChrome(entry) {
   const number = state.index.rooms.indexOf(entry) + 1;
   document.getElementById('room-index').textContent =
@@ -159,6 +187,7 @@ function updateChrome(entry) {
   document.getElementById('room-name').textContent = entry.name;
   document.getElementById('room-blurb').textContent = entry.blurb;
   document.title = `${entry.name} · Dungeon Archive`;
+  syncPlanTop();
 }
 
 function updateInspector(m, entry) {
@@ -194,8 +223,75 @@ function updateInspector(m, entry) {
     a.setAttribute('download', file.split('/').pop());
   }
 
+  document.getElementById('spawn-section').hidden = false;
+  document.getElementById('layout-rooms').hidden = true;
+  document.getElementById('room-downloads').hidden = false;
+  document.getElementById('layout-downloads').hidden = true;
+
   planImage.src = `./${entry.files.plan}`;
   planImage.alt = `${entry.name} floor plan`;
+}
+
+function updateChromeLayout(layout) {
+  document.getElementById('room-index').textContent =
+    `Sample layout · ${layout.rooms.length} rooms · ${layout.links.length} joined doorways`;
+  document.getElementById('room-name').textContent = layout.name;
+  document.getElementById('room-blurb').textContent = layout.description;
+  document.title = `${layout.name} · Dungeon Archive`;
+  syncPlanTop();
+}
+
+function updateInspectorLayout(layout, loaded) {
+  const entries = new Map(loaded.map((item) => [item.pl.slug, item.entry]));
+  const spanX = layout.bounds.maxX - layout.bounds.minX;
+  const spanZ = layout.bounds.maxZ - layout.bounds.minZ;
+  let area = 0;
+  let tris = 0;
+  for (const item of loaded) {
+    area += item.entry.footprint.squareMetres;
+    tris += item.entry.mesh.triangles;
+  }
+
+  document.getElementById('shape-tag').textContent = 'LAYOUT';
+  document.getElementById('st-size').textContent = `${spanX.toFixed(1)} × ${spanZ.toFixed(1)} m`;
+  document.getElementById('st-area').textContent = `${Number(area.toFixed(1)).toLocaleString('en-US')} m²`;
+  document.getElementById('st-grid').textContent = `${loaded.length} rooms`;
+  document.getElementById('st-doors').textContent = String(layout.links.length);
+  document.getElementById('st-tris').textContent = tris.toLocaleString('en-US');
+
+  const list = document.getElementById('door-list');
+  list.innerHTML = '';
+  for (const link of layout.links) {
+    const a = entries.get(link.a.slug);
+    const b = entries.get(link.b.slug);
+    const li = document.createElement('li');
+    li.innerHTML = `<span><span class="side">${link.a.door} ↔ ${link.b.door}</span> · ${a?.name ?? link.a.slug} ↔ ${b?.name ?? link.b.slug}</span><span class="w">${link.width.toFixed(1)} m</span>`;
+    list.appendChild(li);
+  }
+
+  const roomList = document.getElementById('layout-room-list');
+  roomList.innerHTML = '';
+  for (const { pl, entry } of loaded) {
+    const li = document.createElement('li');
+    li.innerHTML = `<span><span class="side">${entry.name}</span></span><span class="w">${pl.offset[0].toFixed(1)}, ${pl.offset[1].toFixed(1)} m · ${pl.rotation}°</span>`;
+    roomList.appendChild(li);
+  }
+
+  document.getElementById('spawn-section').hidden = true;
+  document.getElementById('layout-rooms').hidden = false;
+  document.getElementById('room-downloads').hidden = true;
+  document.getElementById('layout-downloads').hidden = false;
+
+  const layoutHref = `./${state.index.layout ?? 'sample-layout.json'}`;
+  const jsonLink = document.getElementById('dl-layout-json');
+  jsonLink.href = layoutHref;
+  jsonLink.setAttribute('download', layoutHref.split('/').pop());
+  const svgLink = document.getElementById('dl-layout-svg');
+  svgLink.href = './sample-layout.svg';
+  svgLink.setAttribute('download', 'sample-layout.svg');
+
+  planImage.src = './sample-layout.svg';
+  planImage.alt = `${layout.name} floor plan`;
 }
 
 function setView(view) {
@@ -254,6 +350,92 @@ function addGizmos(manifest) {
     0.38,
   );
   group.add(spawnArrow);
+
+  group.visible = state.gizmosOn;
+  scene.add(group);
+  state.gizmos = group;
+}
+
+function layoutRotate(x, z, deg) {
+  const a = (deg * Math.PI) / 180;
+  const c = Math.cos(a);
+  const s = Math.sin(a);
+  return [x * c - z * s, x * s + z * c];
+}
+
+// Gizmos for the joined sample layout: green rings on joined doorways, amber rings on
+// the open ones, and each room's spawn arrow placed in layout space.
+function addLayoutGizmos(layout, loaded) {
+  const group = new THREE.Group();
+  group.name = 'layout-gizmos';
+
+  const ringGeo = new THREE.RingGeometry(0.5, 0.72, 28);
+  ringGeo.rotateX(-Math.PI / 2);
+  const greenMat = new THREE.MeshBasicMaterial({
+    color: 0x6fe3a0,
+    transparent: true,
+    opacity: 0.8,
+    depthWrite: false,
+    side: THREE.DoubleSide,
+  });
+  const amberMat = new THREE.MeshBasicMaterial({
+    color: 0xf0b45a,
+    transparent: true,
+    opacity: 0.65,
+    depthWrite: false,
+    side: THREE.DoubleSide,
+  });
+
+  const joined = new Set();
+  for (const link of layout.links) {
+    joined.add(`${link.a.slug}/${link.a.door}`);
+    joined.add(`${link.b.slug}/${link.b.door}`);
+  }
+
+  for (const { pl, manifest } of loaded) {
+    const toWorld = (x, z) => {
+      const [rx, rz] = layoutRotate(x, z, pl.rotation);
+      return [rx + pl.offset[0], rz + pl.offset[1]];
+    };
+
+    for (const door of manifest.doors) {
+      if (joined.has(`${pl.slug}/${door.id}`)) continue;
+      const [wx, wz] = toWorld(door.position[0], door.position[2]);
+      const ring = new THREE.Mesh(ringGeo, amberMat);
+      ring.position.set(wx, 0.03, wz);
+      group.add(ring);
+      const [nx, nz] = layoutRotate(door.normal[0], door.normal[2], pl.rotation);
+      group.add(
+        new THREE.ArrowHelper(
+          new THREE.Vector3(nx, 0, nz).normalize(),
+          new THREE.Vector3(wx, 0.06, wz),
+          1.5,
+          0xf0b45a,
+          0.45,
+          0.26,
+        ),
+      );
+    }
+
+    const [sx, sz] = toWorld(manifest.spawn.x, manifest.spawn.z);
+    group.add(
+      new THREE.ArrowHelper(
+        facingDir(manifest.spawn.facing + pl.rotation),
+        new THREE.Vector3(sx, 0.08, sz),
+        2.1,
+        0xf3c076,
+        0.62,
+        0.38,
+      ),
+    );
+  }
+
+  for (const link of layout.links) {
+    const ring = new THREE.Mesh(ringGeo, greenMat);
+    ring.scale.setScalar(1.25);
+    ring.position.set(link.position[0], 0.04, link.position[2]);
+    group.add(ring);
+  }
 
   group.visible = state.gizmosOn;
   scene.add(group);
@@ -419,12 +601,106 @@ function clearRoom() {
 }
 
 /* ------------------------------------------------------------------ loading */
+let layoutData = null;
+
+async function loadLayoutData() {
+  if (layoutData) return layoutData;
+  const url = `./${state.index?.layout ?? 'sample-layout.json'}`;
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`sample layout ${res.status}`);
+  layoutData = await res.json();
+  return layoutData;
+}
+
+async function selectLayout() {
+  const token = ++state.token;
+  state.active = null;
+  state.isLayout = true;
+  markActive('__layout');
+  setView('model');
+  setLoading(true, 'Loading sample layout…');
+  toast.hidden = true;
+
+  try {
+    const layout = await loadLayoutData();
+    const loaded = await Promise.all(
+      layout.rooms.map(async (pl) => {
+        const entry = state.index.rooms.find((r) => r.slug === pl.slug);
+        if (!entry) throw new Error(`unknown room ${pl.slug}`);
+        const [gltf, manifest] = await Promise.all([
+          loader.loadAsync(`./${entry.files.glb}`),
+          fetch(`./${entry.files.json}`).then((r) => {
+            if (!r.ok) throw new Error(`manifest ${r.status}`);
+            return r.json();
+          }),
+        ]);
+        return { pl, entry, gltf, manifest };
+      }),
+    );
+
+    if (token !== state.token) {
+      loaded.forEach((item) => disposeObject(item.gltf.scene));
+      return;
+    }
+
+    clearRoom();
+    state.manifest = null;
+
+    const root = new THREE.Group();
+    root.name = layout.name;
+    for (const { pl, entry, gltf, manifest } of loaded) {
+      gltf.scene.traverse((o) => {
+        if (!o.isMesh) return;
+        o.castShadow = true;
+        o.receiveShadow = true;
+        const mats = Array.isArray(o.material) ? o.material : [o.material];
+        mats.forEach((m) => {
+          if (m) m.envMapIntensity = 0.75;
+        });
+      });
+
+      const room = new THREE.Group();
+      room.name = entry.slug;
+      room.position.set(pl.offset[0], 0, pl.offset[1]);
+      room.rotation.y = -THREE.MathUtils.degToRad(pl.rotation);
+      room.add(gltf.scene);
+      root.add(room);
+
+      // The lights live in world space, so rotate each one by its room's placement.
+      for (const l of manifest.lights) {
+        const pos = new THREE.Vector3(l.position[0], l.position[1], l.position[2])
+          .applyAxisAngle(WORLD_UP, room.rotation.y)
+          .add(room.position);
+        const light = new THREE.PointLight(new THREE.Color(l.color), l.intensity * LIGHT_GAIN, l.distance, 1.9);
+        light.position.copy(pos);
+        scene.add(light);
+        state.roomLights.push(light);
+      }
+    }
+
+    scene.add(root);
+    state.model = root;
+
+    addLayoutGizmos(layout, loaded);
+    applyWireframe();
+    fitCamera(DEFAULT_VIEW);
+    updateChromeLayout(layout);
+    updateInspectorLayout(layout, loaded);
+    setLoading(false);
+  } catch (err) {
+    console.error(err);
+    setLoading(false);
+    showToast('Could not load the sample layout. Run "npm run build" and reload.');
+  }
+}
+
 async function selectRoom(slug) {
   const entry = state.index.rooms.find((r) => r.slug === slug);
   if (!entry) return;
 
   const token = ++state.token;
   state.active = entry;
+  state.isLayout = false;
   markActive(slug);
   updateChrome(entry);
   setView('model');
@@ -516,6 +792,7 @@ function resize() {
   renderer.setSize(width, height, false);
   camera.aspect = width / Math.max(height, 1);
   camera.updateProjectionMatrix();
+  syncPlanTop();
 }
 
 new ResizeObserver(resize).observe(stage);
@@ -539,8 +816,12 @@ try {
   renderList(index);
 
   const fromHash = window.location.hash.replace('#', '');
-  const first = index.rooms.find((r) => r.slug === fromHash) ?? index.rooms[0];
-  await selectRoom(first.slug);
+  if (fromHash === '__layout') {
+    await selectLayout();
+  } else {
+    const first = index.rooms.find((r) => r.slug === fromHash) ?? index.rooms[0];
+    await selectRoom(first.slug);
+  }
 } catch (err) {
   console.error(err);
   setLoading(false);
