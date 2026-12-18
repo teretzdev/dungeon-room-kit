@@ -1,7 +1,7 @@
 # Dungeon Archive — Room Kit
 
 **Live preview:** https://teretzdev.github.io/dungeon-room-kit/
-**Download:** https://github.com/teretzdev/dungeon-room-kit/releases/latest (v1.0.0)
+**Download:** https://github.com/teretzdev/dungeon-room-kit/releases/latest (v1.1.0)
 
 The dungeon map split into **15 individual rooms**, each exported as 3D geometry you can
 import into Unity, plus a top-down floor plan and a JSON manifest with doorways, spawn
